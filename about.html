@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Yuelin Liu</title>
+<meta name="description" content="About Yuelin Liu: producer and product manager, Carnegie Mellon ETC, co-founder of Aidolworld.">
+<link rel="canonical" href="https://yuelinliu.me/about">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About — Yuelin Liu">
+<meta property="og:description" content="About Yuelin Liu: producer and product manager, Carnegie Mellon ETC, co-founder of Aidolworld.">
+<meta property="og:url" content="https://yuelinliu.me/about">
+<meta property="og:image" content="https://yuelinliu.me/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#FFFFFF}
+.yl{--card:#F6F6F8;--cardh:#EEEEF1;--ink:#0C0C0C;--text:#333333;--grey:#6E6E73;--pale:#8A8A8F;--line:rgba(0,0,0,0.08);font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:#FFFFFF;min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+.yl a{color:var(--ink)}
+.yl a:focus-visible,.yl button:focus-visible{outline:2px solid #0C0C0C;outline-offset:3px}
+.yl button{font-family:inherit;cursor:pointer}
+.yl img{display:block}
+h1,h2{text-wrap:balance}
+.skip{position:absolute;left:16px;top:-80px;z-index:100;background:#0C0C0C;color:#FFFFFF !important;padding:12px 16px;border-radius:12px;font-size:14px;font-weight:500;text-decoration:none}
+.skip:focus{top:12px}
+.hdr{position:sticky;top:0;z-index:20;background:rgba(255,255,255,0.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.hdr-in{padding:14px 32px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.name{font-size:16px;font-weight:500;text-decoration:none;justify-self:start;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+.pillnav{display:flex;gap:2px;padding:4px;border-radius:56px;background:rgba(255,255,255,0.9);box-shadow:0 10px 10px -5px rgba(0,0,0,0.1),0 0 0 1px rgba(0,0,0,0.06)}
+.pillnav a{display:inline-flex;align-items:center;min-height:36px;padding:0 22px;border-radius:999px;font-size:14px;text-decoration:none;color:var(--grey)}
+.pillnav a:hover{color:var(--ink)}
+.pillnav a.cur{background:#F0F0F2;color:var(--ink);font-weight:500}
+.right{justify-self:end;display:flex;align-items:center;gap:10px}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--grey);padding-right:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:#1F9D55}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;background:#0C0C0C;color:#FFFFFF !important;text-decoration:none;font-size:14px;font-weight:500;padding:0 20px;border-radius:999px;border:none}
+.btn:hover{background:#333333}
+.icon{width:44px;height:44px;border-radius:50%;border:none;background:var(--card);color:var(--ink);display:flex;align-items:center;justify-content:center;padding:0;text-decoration:none}
+.icon:hover{background:var(--cardh)}
+.burger{display:none}
+.c{background:var(--card);border-radius:32px;position:relative;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;box-sizing:border-box;transition:background .15s}
+a.c:hover{background:var(--cardh)}
+a.c:hover .ar{background:#0C0C0C;color:#FFFFFF;border-color:#0C0C0C}
+.shot{position:relative;display:block;flex:1 1 0;min-height:0;margin:12px 12px 0;border-radius:22px;overflow:hidden;background:#E9E9EC}
+.shot > img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.cap{padding:18px 22px 22px;display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.capt{display:flex;flex-direction:column;gap:6px;min-width:0}
+.k{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--grey);font-weight:500}
+.t{font-size:20px;line-height:1.3;font-weight:500;color:var(--grey);letter-spacing:-0.01em}
+.t b{font-weight:500;color:var(--ink)}
+.m{font-size:13px;line-height:1.45;color:var(--grey)}
+.ar{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:#FFFFFF;border:1px solid var(--line);color:var(--grey);display:flex;align-items:center;justify-content:center;transition:background .15s,color .15s}
+.lead{margin:0;font-size:32px;line-height:1.2;font-weight:500;letter-spacing:-0.02em;color:var(--pale)}
+.lead b{font-weight:500;color:var(--ink)}
+.say{font-size:19px;line-height:1.45;color:var(--grey)}
+.seg{display:inline-flex;flex-wrap:wrap;gap:2px;padding:4px;border-radius:26px;background:#FFFFFF;box-shadow:0 0 0 1px rgba(0,0,0,0.06)}
+.seg button{min-height:36px;padding:0 14px;border-radius:999px;border:none;background:none;color:var(--grey);font-size:13px}
+.seg button:hover{color:var(--ink)}
+.seg button.on{background:#0C0C0C;color:#FFFFFF;font-weight:500}
+.lk{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:0 16px;border-radius:16px;background:#FFFFFF;text-decoration:none;font-size:15px;font-weight:500}
+.lk span:last-child{font-weight:400;font-size:13px;color:var(--grey)}
+.lk:hover{background:#0C0C0C;color:#FFFFFF !important}
+.lk:hover span:last-child{color:#FFFFFF}
+.row{display:flex;gap:14px;align-items:center;text-decoration:none;padding:10px;border-radius:18px;margin:0 -10px}
+.row:hover{background:#FFFFFF}
+.row img{flex:0 0 auto;width:84px;height:60px;object-fit:cover;border-radius:12px}
+.mi{display:flex;justify-content:space-between;align-items:center;min-height:48px;font-size:17px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--line)}
+.c{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+.d1{animation-delay:.06s}.d2{animation-delay:.12s}.d3{animation-delay:.18s}.d4{animation-delay:.24s}.d5{animation-delay:.3s}.d6{animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+a.c{transition:background .15s,transform .25s cubic-bezier(.2,.7,.2,1)}
+a.c:active{transform:scale(.985)}
+.shot > img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+a.c:hover .shot > img,a.c:focus-visible .shot > img{transform:scale(1.05)}
+.ar svg{transition:transform .25s}
+a.c:hover .ar svg,a.c:focus-visible .ar svg{transform:translate(2px,-2px)}
+.view{position:absolute;left:50%;top:50%;transform:translate(-50%,-20%);opacity:0;background:rgba(12,12,12,0.88);color:#FFFFFF;font-size:13px;font-weight:500;padding:10px 18px;border-radius:999px;white-space:nowrap;pointer-events:none;transition:opacity .2s,transform .3s cubic-bezier(.2,.7,.2,1)}
+a.c:hover .view,a.c:focus-visible .view{opacity:1;transform:translate(-50%,-50%)}
+.rot{display:inline-grid;vertical-align:bottom;color:var(--ink)}
+.rot span{grid-area:1/1;opacity:0;animation:rot 10s infinite}
+.rot span:nth-child(2){animation-delay:2.5s}.rot span:nth-child(3){animation-delay:5s}.rot span:nth-child(4){animation-delay:7.5s}
+@keyframes rot{0%{opacity:0;transform:translateY(45%)}4%,22%{opacity:1;transform:none}26%,100%{opacity:0;transform:translateY(-45%)}}
+.say{transition:color .2s,transform .25s}
+.say:hover{color:var(--ink);transform:translateX(6px)}
+.lk,.row,.tag,.role{transition:background .18s,color .18s,transform .2s}
+.lk:hover{transform:translateX(4px)}
+@media (hover:none){.view{display:none}}
+@media (prefers-reduced-motion:reduce){.c,.rot span{animation:none !important}.rot span:first-child{opacity:1}.shot > img,.ar svg,.view,.say,.lk,a.c{transition:none !important}}
+
+.page{width:100%;max-width:1440px;margin:0 auto;padding:8px 32px 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.bento > .c{padding:36px;gap:16px}
+.s8{grid-column:span 8}.s7{grid-column:span 7}.s5{grid-column:span 5}.s4{grid-column:span 4}.s12{grid-column:span 12}
+.r2{grid-row:span 2}
+.bento > .pc{padding:12px;min-height:480px}
+.pc .shot{margin:0}
+.h3{margin:0;font-size:24px;line-height:1.25;font-weight:500;letter-spacing:-0.015em;color:var(--pale)}
+.h3 b{font-weight:500;color:var(--ink)}
+.role{flex:1 1 240px;display:flex;flex-direction:column;gap:4px;padding:16px 18px;border-radius:18px;background:#FFFFFF;text-decoration:none}
+.role:hover{background:#0C0C0C;color:#FFFFFF !important}
+.role:hover .m{color:#FFFFFF}
+.tag{display:inline-flex;align-items:center;min-height:30px;padding:0 12px;border-radius:999px;background:#FFFFFF;font-size:13px;color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.xrow{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--line)}
+.xrow b{font-weight:500;font-size:16px}
+.panel{background:#FFFFFF;border-radius:22px;padding:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:flex-end;justify-content:space-between}
+.contact{flex-direction:row !important;flex-wrap:wrap;gap:32px !important;align-items:flex-end}
+.fa{animation:swapa .45s cubic-bezier(.2,.7,.2,1)}
+.fb{animation:swapb .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes swapa{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes swapb{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+.track{height:3px;border-radius:3px;background:#E6E6EA;overflow:hidden}
+.track i{display:block;height:100%;background:#0C0C0C;transition:width .45s cubic-bezier(.2,.7,.2,1)}
+a.inv{transition:background .25s,color .25s,transform .25s}
+a.inv:hover,a.inv:focus-visible{background:#0C0C0C}
+a.inv:hover .k,a.inv:hover .m,a.inv:focus-visible .k,a.inv:focus-visible .m{color:#C9C9CE}
+a.inv:hover .h3 b,a.inv:focus-visible .h3 b{color:#FFFFFF}
+.proof{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:14px;font-weight:500;opacity:0;transform:translateY(10px);transition:opacity .25s,transform .3s cubic-bezier(.2,.7,.2,1)}
+a.inv:hover .proof,a.inv:focus-visible .proof{opacity:1;transform:none;color:#FFFFFF;border-color:rgba(255,255,255,0.2)}
+.pc .shot > img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.pc:hover .shot > img{transform:scale(1.04)}
+.tag:hover{background:#0C0C0C;color:#FFFFFF}
+.role:hover{transform:translateY(-3px)}
+@media (hover:none){.proof{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fa,.fb{animation:none}.proof,.track i,.pc .shot > img{transition:none}}
+.foot{width:100%;max-width:1440px;margin:0 auto;box-sizing:border-box;padding:0 40px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:13px;color:var(--grey)}
+@media (max-width:900px){
+.pillnav{display:none !important}
+.hdr .status{display:none !important}
+.burger{display:flex !important}
+.hdr-in{grid-template-columns:1fr auto;padding:10px 16px}
+.page{padding:8px 16px 20px}
+.bento > .c{grid-column:span 12;grid-row:auto}
+.bento > .s4.pr{grid-column:span 12}
+}
+@media (max-width:599px){
+.bento > .c{padding:26px}
+.bento > .pc{padding:10px;min-height:420px}
+.lead{font-size:27px}
+.panel{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.c,.ar{transition:none}}
+</style>
+</head>
+<body data-page="About">
+<div id="dc-root">
+
+<div class="yl">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr">
+<div class="hdr-in">
+<a class="name" href="index.html" aria-label="Yuelin Liu, home">Yuelin Liu</a>
+<nav class="pillnav" aria-label="Primary">
+<a href="index.html">Home</a>
+<a class="cur" href="about.html" aria-current="page">About</a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="right">
+<span class="status"><span class="dot" aria-hidden="true"></span>Open to full-time roles · Summer 2027</span>
+<a class="btn" href="#contact">Résumé</a>
+<button class="icon burger" type="button" aria-label="Menu" aria-expanded="false">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"></path></svg>
+
+</button>
+</div>
+</div>
+
+</header>
+<main id="main" class="page" tabindex="-1">
+<div class="bento">
+
+<section class="c s8">
+<div class="k">About</div>
+<h1 class="lead" style="font-size: 36px"><b>Hi, I’m Yuelin.</b> I produce interactive experiences, and <b>the products behind them</b>.</h1>
+<div class="say">3+ years shipping interactive experiences across AI, XR, mobile and PC.</div>
+<div class="m">MET · Carnegie Mellon ETC · May 2027 &nbsp;·&nbsp; Pittsburgh, PA &nbsp;·&nbsp; Mandarin · English</div>
+<div style="margin-top: auto; padding-top: 16px; display: flex; flex-wrap: wrap; gap: 10px">
+<a class="role" href="index.html"><span class="k" style="color: inherit">Role 1</span><span style="font-size: 18px; font-weight: 500">Entertainment experience producer</span><span class="m">Picasso · BVW · A(i)dol →</span></a>
+<a class="role" href="index.html"><span class="k" style="color: inherit">Role 2</span><span style="font-size: 18px; font-weight: 500">AI / tech product manager</span><span class="m">Maestro · A(i)dol →</span></a>
+</div>
+</section>
+
+<div class="c s4 pc d1">
+<span class="shot"><img src="assets/img/b2f138d515b3c63b5343b502d4d2153c.webp" alt="Portrait of Yuelin Liu outdoors on a university campus" style="object-position: center 20%"></span>
+<span class="cap" style="padding: 14px 12px 8px"><span class="status" style="padding: 0"><span class="dot" aria-hidden="true"></span>Open to full-time roles · Summer 2027</span></span>
+</div>
+
+<section class="c s12 d2">
+<div class="k">My path</div>
+<h2 class="h3"><b>From film sets</b> to sprint boards.</h2>
+<div class="seg" role="tablist" aria-label="Career path" style="align-self: flex-start">
+
+<button type="button" role="tab" class="" aria-selected="false">2023 · Documentary director</button>
+
+<button type="button" role="tab" class="" aria-selected="false">2024 · B.S. + design projects</button>
+
+<button type="button" role="tab" class="" aria-selected="false">2024 – 25 · Alibaba Group</button>
+
+<button type="button" role="tab" class="" aria-selected="false">2025 – 26 · CMU ETC producer</button>
+
+<button type="button" role="tab" class="on" aria-selected="true">Now · A(i)dol &amp; teaching</button>
+
+</div>
+<div class="track" aria-hidden="true"><i style="width: 100%"></i></div>
+<div class="panel" role="tabpanel" aria-live="polite">
+<div class="fb" style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 420px">
+<div class="k">Now · Aidolworld, Inc. · CMU ETC</div>
+<div style="font-size: 26px; line-height: 1.2; font-weight: 500; letter-spacing: -0.015em">Co-founder, producer and Lead Production TA.</div>
+<div class="m" style="font-size: 15px">An AI idol game that became a startup.</div>
+<div class="tags" style="padding-top: 6px">
+<span class="tag" style="background: var(--card)">3 sprints · 3 playtests</span><span class="tag" style="background: var(--card)">79 students · 64 prototypes</span>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+<button type="button" class="icon" style="background: var(--card)" aria-label="Previous step"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg></button>
+<button type="button" class="icon" style="background: var(--card)" aria-label="Next step"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></button>
+<a class="btn" href="aidol.html">See A(i)dol →</a>
+</div>
+</div>
+</section>
+
+<a class="c s4 pr inv d1" href="bvw.html"><span class="k">How I work · 1</span><span class="h3"><b>Process that frees creativity</b></span><span class="m" style="font-size: 15px">Agile/Scrum, clear owners, a visible schedule.</span><span class="proof"><span>Proof: 4 / 4 worlds on time · BVW</span><span aria-hidden="true">→</span></span></a>
+<a class="c s4 pr inv d2" href="aidol.html"><span class="k">How I work · 2</span><span class="h3"><b>Players set the direction</b></span><span class="m" style="font-size: 15px">Live playtests turn player reactions into design decisions.</span><span class="proof"><span>Proof: 76 playtest responses · A(i)dol</span><span aria-hidden="true">→</span></span></a>
+<a class="c s4 pr inv d3" href="maestro.html"><span class="k">How I work · 3</span><span class="h3"><b>Creative work that pays for itself</b></span><span class="m" style="font-size: 15px">Budgets, product metrics, business cases.</span><span class="proof"><span>Proof: ~10× projected return · Maestro</span><span aria-hidden="true">→</span></span></a>
+
+<section class="c s7 r2">
+<div class="k">Experience</div>
+<div>
+<div class="xrow"><div style="display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px"><b>Co-founder, CEO · Aidolworld, Inc.</b><span class="m">A(i)dol startup · 6 founders · 7 singles on Spotify</span></div><span class="m">Nov 2026 – now</span></div>
+<div class="xrow"><div style="display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px"><b>Lead Production TA · Building Virtual Worlds, CMU ETC</b><span class="m">79 graduate students · 64 rapid prototypes · 15 weeks</span></div><span class="m">Aug 2026 – now</span></div>
+<div class="xrow"><div style="display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px"><b>Production Instructor · NHSGA, CMU ETC</b><span class="m">Co-taught game production to 76 high school students</span></div><span class="m">Jun – Aug 2026</span></div>
+<div class="xrow"><div style="display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px"><b>Project Coordinator Intern · Alibaba Group (Intime Retail)</b><span class="m">AI adoption 0% → 78% · campaigns 6 → 17 countries</span></div><span class="m">Aug 2024 – Feb 2025</span></div>
+<div class="xrow"><div style="display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px"><b>Documentary Director · Actuality Abroad</b><span class="m">Two shorts in Guatemala on a 4-week schedule</span></div><span class="m">Jun – Aug 2023</span></div>
+</div>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px">
+<a class="btn" href="assets/docs/Yuelin_Liu_Resume_Experience_Producer.pdf">Résumé · Experience producer ↓</a>
+<a class="btn" href="assets/docs/Yuelin_Liu_Resume_Product_Manager.pdf">Résumé · Product manager ↓</a>
+</div>
+</section>
+
+<section class="c s5">
+<div class="k">Toolkit</div>
+<div class="m">Production</div><div class="tags"><span class="tag">Agile/Scrum</span><span class="tag">Sprint planning</span><span class="tag">Playtesting</span><span class="tag">Budgeting</span><span class="tag">Risk management</span><span class="tag">Jira</span><span class="tag">Confluence</span><span class="tag">Miro</span><span class="tag">Perforce</span></div>
+<div class="m">Development &amp; design</div><div class="tags"><span class="tag">Unity</span><span class="tag">Unreal Engine 5</span><span class="tag">C#</span><span class="tag">Figma</span><span class="tag">Photoshop</span><span class="tag">Illustrator</span><span class="tag">Video editing</span></div>
+<div class="m">AI tools</div><div class="tags"><span class="tag">Stable Diffusion</span><span class="tag">Midjourney</span><span class="tag">GPT</span><span class="tag">ElevenLabs</span><span class="tag">Suno</span><span class="tag">Seedance</span></div>
+</section>
+
+<section class="c s5">
+<div class="k">Education &amp; credentials</div>
+<div style="display: flex; flex-direction: column; gap: 4px"><b style="font-weight: 500; font-size: 16px">Master of Entertainment Technology</b><span class="m">Carnegie Mellon University · expected May 2027</span></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><b style="font-weight: 500; font-size: 16px">B.S. Telecommunication (Film &amp; TV Production)</b><span class="m">Minor in Digital Arts &amp; Sciences · University of Florida · 2024 · Summa Cum Laude</span></div>
+<div class="tags"><span class="tag">Certified ScrumMaster (CSM)</span><span class="tag">PMP · expected Dec 2026</span><span class="tag">Serious Play 2026 winner</span></div>
+</section>
+
+<section id="contact" class="c s12 contact">
+<div style="display: flex; flex-direction: column; gap: 16px; flex: 1 1 320px">
+<span class="status" style="padding: 0"><span class="dot" aria-hidden="true"></span>Open to full-time roles · Summer 2027</span>
+<h2 class="lead"><b>Let’s talk</b> about a game, an XR experience or an AI product.</h2>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px; flex: 1 1 320px">
+<a class="lk" href="mailto:hello@yuelinliu.me"><span>Email</span><span>hello@yuelinliu.me</span></a>
+<a class="lk" href="https://www.linkedin.com/in/yuelin23/"><span>LinkedIn</span><span>in/yuelin23 ↗</span></a>
+<a class="lk" href="https://www.instagram.com/yuelinl/"><span>Instagram</span><span>@yuelinl ↗</span></a>
+<a class="lk" href="assets/docs/Yuelin_Liu_Resume_Experience_Producer.pdf"><span>Résumé · Experience producer</span><span>PDF ↓</span></a>
+<a class="lk" href="assets/docs/Yuelin_Liu_Resume_Product_Manager.pdf"><span>Résumé · Product manager</span><span>PDF ↓</span></a>
+</div>
+</section>
+
+</div>
+</main>
+<footer class="foot"><span>© 2026 Yuelin Liu</span><span>Producer &amp; product manager · Pittsburgh</span></footer>
+</div>
+</div>
+<script src="js/dc-lite.js"></script>
+<script>
+DC.define("About","\n\n\u003cdiv class=\"yl\">\n\u003ca class=\"skip\" href=\"#main\">Skip to content\u003c/a>\n\n\u003cheader class=\"hdr\">\n\u003cdiv class=\"hdr-in\">\n\u003ca class=\"name\" href=\"index.html\" aria-label=\"Yuelin Liu, home\">Yuelin Liu\u003c/a>\n\u003cnav class=\"pillnav\" aria-label=\"Primary\">\n\u003ca href=\"index.html\">Home\u003c/a>\n\u003ca class=\"cur\" href=\"about.html\" aria-current=\"page\">About\u003c/a>\n\u003ca href=\"#contact\" onClick=\"{{goContact}}\">Contact\u003c/a>\n\u003c/nav>\n\u003cdiv class=\"right\">\n\u003cspan class=\"status\">\u003cspan class=\"dot\" aria-hidden=\"true\">\u003c/span>Open to full-time roles · Summer 2027\u003c/span>\n\u003ca class=\"btn\" href=\"#contact\" onClick=\"{{goContact}}\">Résumé\u003c/a>\n\u003cbutton class=\"icon burger\" type=\"button\" aria-label=\"Menu\" aria-expanded=\"{{menuOpen}}\" onClick=\"{{toggleMenu}}\">\n\u003csc-if value=\"{{menuClosed}}\" hint-placeholder-val=\"{{ true }}\">\u003csvg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\u003cpath d=\"M4 8h16M4 16h16\">\u003c/path>\u003c/svg>\u003c/sc-if>\n\u003csc-if value=\"{{menuOpen}}\" hint-placeholder-val=\"{{ false }}\">\u003csvg aria-hidden=\"true\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\u003cpath d=\"M6 6l12 12M18 6L6 18\">\u003c/path>\u003c/svg>\u003c/sc-if>\n\u003c/button>\n\u003c/div>\n\u003c/div>\n\u003csc-if value=\"{{menuOpen}}\" hint-placeholder-val=\"{{ false }}\">\n\u003cnav aria-label=\"Menu\" style=\"position: absolute; left: 12px; right: 12px; top: 100%; background: #FFFFFF; border-radius: 24px; box-shadow: 0 24px 48px rgba(0,0,0,0.16), 0 0 0 1px rgba(0,0,0,0.06); padding: 8px 20px 18px; display: flex; flex-direction: column; max-height: 720px; overflow-y: auto\">\n\u003ca class=\"mi\" href=\"aidol.html\">A(i)dol\u003cspan aria-hidden=\"true\" style=\"color: var(--grey)\">↗\u003c/span>\u003c/a>\n\u003ca class=\"mi\" href=\"picasso.html\">The Last Voyage of the Picasso\u003cspan aria-hidden=\"true\" style=\"color: var(--grey)\">↗\u003c/span>\u003c/a>\n\u003ca class=\"mi\" href=\"bvw.html\">Building Virtual Worlds\u003cspan aria-hidden=\"true\" style=\"color: var(--grey)\">↗\u003c/span>\u003c/a>\n\u003ca class=\"mi\" href=\"maestro.html\">Maestro\u003cspan aria-hidden=\"true\" style=\"color: var(--grey)\">↗\u003c/span>\u003c/a>\n\u003ca class=\"mi\" href=\"about.html\">About\u003cspan aria-hidden=\"true\" style=\"color: var(--grey)\">→\u003c/span>\u003c/a>\n\u003ca class=\"mi\" href=\"#contact\" onClick=\"{{goContact}}\">Contact &amp; résumé\u003cspan aria-hidden=\"true\" style=\"color: var(--grey)\">↓\u003c/span>\u003c/a>\n\u003cspan class=\"status\" style=\"padding-top: 16px\">\u003cspan class=\"dot\" aria-hidden=\"true\">\u003c/span>Open to full-time roles · Summer 2027\u003c/span>\n\u003c/nav>\n\u003c/sc-if>\n\u003c/header>\n\u003cmain id=\"main\" class=\"page\" tabindex=\"-1\">\n\u003cdiv class=\"bento\">\n\n\u003csection class=\"c s8\">\n\u003cdiv class=\"k\">About\u003c/div>\n\u003ch1 class=\"lead\" style=\"font-size: 36px\">\u003cb>Hi, I’m Yuelin.\u003c/b> I produce interactive experiences, and \u003cb>the products behind them\u003c/b>.\u003c/h1>\n\u003cdiv class=\"say\">3+ years shipping interactive experiences across AI, XR, mobile and PC.\u003c/div>\n\u003cdiv class=\"m\">MET · Carnegie Mellon ETC · May 2027 &nbsp;·&nbsp; Pittsburgh, PA &nbsp;·&nbsp; Mandarin · English\u003c/div>\n\u003cdiv style=\"margin-top: auto; padding-top: 16px; display: flex; flex-wrap: wrap; gap: 10px\">\n\u003ca class=\"role\" href=\"index.html\">\u003cspan class=\"k\" style=\"color: inherit\">Role 1\u003c/span>\u003cspan style=\"font-size: 18px; font-weight: 500\">Entertainment experience producer\u003c/span>\u003cspan class=\"m\">Picasso · BVW · A(i)dol →\u003c/span>\u003c/a>\n\u003ca class=\"role\" href=\"index.html\">\u003cspan class=\"k\" style=\"color: inherit\">Role 2\u003c/span>\u003cspan style=\"font-size: 18px; font-weight: 500\">AI / tech product manager\u003c/span>\u003cspan class=\"m\">Maestro · A(i)dol →\u003c/span>\u003c/a>\n\u003c/div>\n\u003c/section>\n\n\u003cdiv class=\"c s4 pc d1\">\n\u003cspan class=\"shot\">\u003cimg src=\"assets/img/b2f138d515b3c63b5343b502d4d2153c.webp\" alt=\"Portrait of Yuelin Liu outdoors on a university campus\" style=\"object-position: center 20%\">\u003c/span>\n\u003cspan class=\"cap\" style=\"padding: 14px 12px 8px\">\u003cspan class=\"status\" style=\"padding: 0\">\u003cspan class=\"dot\" aria-hidden=\"true\">\u003c/span>Open to full-time roles · Summer 2027\u003c/span>\u003c/span>\n\u003c/div>\n\n\u003csection class=\"c s12 d2\">\n\u003cdiv class=\"k\">My path\u003c/div>\n\u003ch2 class=\"h3\">\u003cb>From film sets\u003c/b> to sprint boards.\u003c/h2>\n\u003cdiv class=\"seg\" role=\"tablist\" aria-label=\"Career path\" style=\"align-self: flex-start\">\n\u003csc-for list=\"{{steps}}\" as=\"st\" hint-placeholder-count=\"5\">\n\u003cbutton type=\"button\" role=\"tab\" class=\"{{st.cls}}\" aria-selected=\"{{st.on}}\" onClick=\"{{st.pick}}\">{{st.year}} · {{st.short}}\u003c/button>\n\u003c/sc-for>\n\u003c/div>\n\u003cdiv class=\"track\" aria-hidden=\"true\">\u003ci style=\"width: {{pct}}\">\u003c/i>\u003c/div>\n\u003cdiv class=\"panel\" role=\"tabpanel\" aria-live=\"polite\">\n\u003cdiv class=\"{{panelCls}}\" style=\"display: flex; flex-direction: column; gap: 10px; flex: 1 1 420px\">\n\u003cdiv class=\"k\">{{cur.year}} · {{cur.where}}\u003c/div>\n\u003cdiv style=\"font-size: 26px; line-height: 1.2; font-weight: 500; letter-spacing: -0.015em\">{{cur.title}}\u003c/div>\n\u003cdiv class=\"m\" style=\"font-size: 15px\">{{cur.line}}\u003c/div>\n\u003cdiv class=\"tags\" style=\"padding-top: 6px\">\n\u003csc-for list=\"{{cur.facts}}\" as=\"f\" hint-placeholder-count=\"2\">\u003cspan class=\"tag\" style=\"background: var(--card)\">{{f}}\u003c/span>\u003c/sc-for>\n\u003c/div>\n\u003c/div>\n\u003cdiv style=\"display: flex; flex-wrap: wrap; gap: 8px; align-items: center\">\n\u003cbutton type=\"button\" class=\"icon\" style=\"background: var(--card)\" aria-label=\"Previous step\" onClick=\"{{prev}}\">\u003csvg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M19 12H5M12 19l-7-7 7-7\">\u003c/path>\u003c/svg>\u003c/button>\n\u003cbutton type=\"button\" class=\"icon\" style=\"background: var(--card)\" aria-label=\"Next step\" onClick=\"{{next}}\">\u003csvg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\u003cpath d=\"M5 12h14M12 5l7 7-7 7\">\u003c/path>\u003c/svg>\u003c/button>\n\u003ca class=\"btn\" href=\"{{cur.href}}\">{{cur.cta}} →\u003c/a>\n\u003c/div>\n\u003c/div>\n\u003c/section>\n\n\u003ca class=\"c s4 pr inv d1\" href=\"bvw.html\">\u003cspan class=\"k\">How I work · 1\u003c/span>\u003cspan class=\"h3\">\u003cb>Process that frees creativity\u003c/b>\u003c/span>\u003cspan class=\"m\" style=\"font-size: 15px\">Agile/Scrum, clear owners, a visible schedule.\u003c/span>\u003cspan class=\"proof\">\u003cspan>Proof: 4 / 4 worlds on time · BVW\u003c/span>\u003cspan aria-hidden=\"true\">→\u003c/span>\u003c/span>\u003c/a>\n\u003ca class=\"c s4 pr inv d2\" href=\"aidol.html\">\u003cspan class=\"k\">How I work · 2\u003c/span>\u003cspan class=\"h3\">\u003cb>Players set the direction\u003c/b>\u003c/span>\u003cspan class=\"m\" style=\"font-size: 15px\">Live playtests turn player reactions into design decisions.\u003c/span>\u003cspan class=\"proof\">\u003cspan>Proof: 76 playtest responses · A(i)dol\u003c/span>\u003cspan aria-hidden=\"true\">→\u003c/span>\u003c/span>\u003c/a>\n\u003ca class=\"c s4 pr inv d3\" href=\"maestro.html\">\u003cspan class=\"k\">How I work · 3\u003c/span>\u003cspan class=\"h3\">\u003cb>Creative work that pays for itself\u003c/b>\u003c/span>\u003cspan class=\"m\" style=\"font-size: 15px\">Budgets, product metrics, business cases.\u003c/span>\u003cspan class=\"proof\">\u003cspan>Proof: ~10× projected return · Maestro\u003c/span>\u003cspan aria-hidden=\"true\">→\u003c/span>\u003c/span>\u003c/a>\n\n\u003csection class=\"c s7 r2\">\n\u003cdiv class=\"k\">Experience\u003c/div>\n\u003cdiv>\n\u003cdiv class=\"xrow\">\u003cdiv style=\"display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px\">\u003cb>Co-founder, CEO · Aidolworld, Inc.\u003c/b>\u003cspan class=\"m\">A(i)dol startup · 6 founders · 7 singles on Spotify\u003c/span>\u003c/div>\u003cspan class=\"m\">Nov 2026 – now\u003c/span>\u003c/div>\n\u003cdiv class=\"xrow\">\u003cdiv style=\"display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px\">\u003cb>Lead Production TA · Building Virtual Worlds, CMU ETC\u003c/b>\u003cspan class=\"m\">79 graduate students · 64 rapid prototypes · 15 weeks\u003c/span>\u003c/div>\u003cspan class=\"m\">Aug 2026 – now\u003c/span>\u003c/div>\n\u003cdiv class=\"xrow\">\u003cdiv style=\"display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px\">\u003cb>Production Instructor · NHSGA, CMU ETC\u003c/b>\u003cspan class=\"m\">Co-taught game production to 76 high school students\u003c/span>\u003c/div>\u003cspan class=\"m\">Jun – Aug 2026\u003c/span>\u003c/div>\n\u003cdiv class=\"xrow\">\u003cdiv style=\"display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px\">\u003cb>Project Coordinator Intern · Alibaba Group (Intime Retail)\u003c/b>\u003cspan class=\"m\">AI adoption 0% → 78% · campaigns 6 → 17 countries\u003c/span>\u003c/div>\u003cspan class=\"m\">Aug 2024 – Feb 2025\u003c/span>\u003c/div>\n\u003cdiv class=\"xrow\">\u003cdiv style=\"display: flex; flex-direction: column; gap: 4px; flex: 1 1 300px\">\u003cb>Documentary Director · Actuality Abroad\u003c/b>\u003cspan class=\"m\">Two shorts in Guatemala on a 4-week schedule\u003c/span>\u003c/div>\u003cspan class=\"m\">Jun – Aug 2023\u003c/span>\u003c/div>\n\u003c/div>\n\u003cdiv style=\"margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px\">\n\u003ca class=\"btn\" href=\"assets/docs/Yuelin_Liu_Resume_Experience_Producer.pdf\">Résumé · Experience producer ↓\u003c/a>\n\u003ca class=\"btn\" href=\"assets/docs/Yuelin_Liu_Resume_Product_Manager.pdf\">Résumé · Product manager ↓\u003c/a>\n\u003c/div>\n\u003c/section>\n\n\u003csection class=\"c s5\">\n\u003cdiv class=\"k\">Toolkit\u003c/div>\n\u003cdiv class=\"m\">Production\u003c/div>\u003cdiv class=\"tags\">\u003cspan class=\"tag\">Agile/Scrum\u003c/span>\u003cspan class=\"tag\">Sprint planning\u003c/span>\u003cspan class=\"tag\">Playtesting\u003c/span>\u003cspan class=\"tag\">Budgeting\u003c/span>\u003cspan class=\"tag\">Risk management\u003c/span>\u003cspan class=\"tag\">Jira\u003c/span>\u003cspan class=\"tag\">Confluence\u003c/span>\u003cspan class=\"tag\">Miro\u003c/span>\u003cspan class=\"tag\">Perforce\u003c/span>\u003c/div>\n\u003cdiv class=\"m\">Development &amp; design\u003c/div>\u003cdiv class=\"tags\">\u003cspan class=\"tag\">Unity\u003c/span>\u003cspan class=\"tag\">Unreal Engine 5\u003c/span>\u003cspan class=\"tag\">C#\u003c/span>\u003cspan class=\"tag\">Figma\u003c/span>\u003cspan class=\"tag\">Photoshop\u003c/span>\u003cspan class=\"tag\">Illustrator\u003c/span>\u003cspan class=\"tag\">Video editing\u003c/span>\u003c/div>\n\u003cdiv class=\"m\">AI tools\u003c/div>\u003cdiv class=\"tags\">\u003cspan class=\"tag\">Stable Diffusion\u003c/span>\u003cspan class=\"tag\">Midjourney\u003c/span>\u003cspan class=\"tag\">GPT\u003c/span>\u003cspan class=\"tag\">ElevenLabs\u003c/span>\u003cspan class=\"tag\">Suno\u003c/span>\u003cspan class=\"tag\">Seedance\u003c/span>\u003c/div>\n\u003c/section>\n\n\u003csection class=\"c s5\">\n\u003cdiv class=\"k\">Education &amp; credentials\u003c/div>\n\u003cdiv style=\"display: flex; flex-direction: column; gap: 4px\">\u003cb style=\"font-weight: 500; font-size: 16px\">Master of Entertainment Technology\u003c/b>\u003cspan class=\"m\">Carnegie Mellon University · expected May 2027\u003c/span>\u003c/div>\n\u003cdiv style=\"display: flex; flex-direction: column; gap: 4px\">\u003cb style=\"font-weight: 500; font-size: 16px\">B.S. Telecommunication (Film &amp; TV Production)\u003c/b>\u003cspan class=\"m\">Minor in Digital Arts &amp; Sciences · University of Florida · 2024 · Summa Cum Laude\u003c/span>\u003c/div>\n\u003cdiv class=\"tags\">\u003cspan class=\"tag\">Certified ScrumMaster (CSM)\u003c/span>\u003cspan class=\"tag\">PMP · expected Dec 2026\u003c/span>\u003cspan class=\"tag\">Serious Play 2026 winner\u003c/span>\u003c/div>\n\u003c/section>\n\n\u003csection id=\"contact\" class=\"c s12 contact\">\n\u003cdiv style=\"display: flex; flex-direction: column; gap: 16px; flex: 1 1 320px\">\n\u003cspan class=\"status\" style=\"padding: 0\">\u003cspan class=\"dot\" aria-hidden=\"true\">\u003c/span>Open to full-time roles · Summer 2027\u003c/span>\n\u003ch2 class=\"lead\">\u003cb>Let’s talk\u003c/b> about a game, an XR experience or an AI product.\u003c/h2>\n\u003c/div>\n\u003cdiv style=\"display: flex; flex-direction: column; gap: 10px; flex: 1 1 320px\">\n\u003ca class=\"lk\" href=\"mailto:hello@yuelinliu.me\">\u003cspan>Email\u003c/span>\u003cspan>hello@yuelinliu.me\u003c/span>\u003c/a>\n\u003ca class=\"lk\" href=\"https://www.linkedin.com/in/yuelin23/\">\u003cspan>LinkedIn\u003c/span>\u003cspan>in/yuelin23 ↗\u003c/span>\u003c/a>\n\u003ca class=\"lk\" href=\"https://www.instagram.com/yuelinl/\">\u003cspan>Instagram\u003c/span>\u003cspan>@yuelinl ↗\u003c/span>\u003c/a>\n\u003ca class=\"lk\" href=\"assets/docs/Yuelin_Liu_Resume_Experience_Producer.pdf\">\u003cspan>Résumé · Experience producer\u003c/span>\u003cspan>PDF ↓\u003c/span>\u003c/a>\n\u003ca class=\"lk\" href=\"assets/docs/Yuelin_Liu_Resume_Product_Manager.pdf\">\u003cspan>Résumé · Product manager\u003c/span>\u003cspan>PDF ↓\u003c/span>\u003c/a>\n\u003c/div>\n\u003c/section>\n\n\u003c/div>\n\u003c/main>\n\u003cfooter class=\"foot\">\u003cspan>© 2026 Yuelin Liu\u003c/span>\u003cspan>Producer &amp; product manager · Pittsburgh\u003c/span>\u003c/footer>\n\u003c/div>\n","\nclass Component extends DCLogic {\nrenderVals() {\nconst s = this.state || {};\nconst menuOpen = !!s.menu;\nconst goContact = (e) => {\n  e.preventDefault();\n  this.setState({ menu: false });\n  const doc = e.currentTarget.ownerDocument;\n  const el = doc.getElementById('contact');\n  if (!el) return;\n  const rail = doc.getElementById('rail');\n  if (rail && rail.scrollWidth > rail.clientWidth + 4) {\n    rail.scrollTo({ left: el.offsetLeft - rail.offsetLeft - 32, behavior: 'smooth' });\n  } else {\n    const win = doc.defaultView;\n    win.scrollTo({ top: el.getBoundingClientRect().top + win.scrollY - 84, behavior: 'smooth' });\n  }\n};\nconst i = s.step == null ? 4 : s.step;\nconst data = [\n  { year: '2023', short: 'Documentary director', where: 'Actuality Abroad · Guatemala', title: 'Two short documentaries in four weeks.', line: 'Where I first learned to run a production.', facts: ['2 films delivered on time', '1st place · MY HERO film festival'], href: 'documentaries.html', cta: 'See the films' },\n  { year: '2024', short: 'B.S. + design projects', where: 'University of Florida', title: 'Designing experiences people can step into.', line: 'Web art, projection art and a retail service concept.', facts: ['Existentialism Beyond Pages', 'Luxury handbag shopping'], href: 'existentialism.html', cta: 'See a design project' },\n  { year: '2024 – 25', short: 'Alibaba Group', where: 'Hangzhou · Project Coordinator Intern', title: 'I turn messy, multi-team work into systems that ship.', line: 'Three cross-functional projects in six months.', facts: ['AI adoption 0% → 78%', '6 → 17 countries'], href: 'alibaba.html', cta: 'See the projects' },\n  { year: '2025 – 26', short: 'CMU ETC producer', where: 'Carnegie Mellon ETC', title: 'Rapid prototypes, then an award-winning VR game.', line: 'Building Virtual Worlds and The Last Voyage of the Picasso.', facts: ['4 / 4 worlds on time', 'Serious Play 2026 winner'], href: 'picasso.html', cta: 'See Picasso' },\n  { year: 'Now', short: 'A(i)dol & teaching', where: 'Aidolworld, Inc. · CMU ETC', title: 'Co-founder, producer and Lead Production TA.', line: 'An AI idol game that became a startup.', facts: ['3 sprints · 3 playtests', '79 students · 64 prototypes'], href: 'aidol.html', cta: 'See A(i)dol' }\n];\nconst steps = data.map((d, k) => ({ year: d.year, short: d.short, on: k === i, cls: k === i ? 'on' : '', pick: () => this.setState({ step: k }) }));\nreturn {\n  menuOpen,\n  menuClosed: !menuOpen,\n  toggleMenu: () => this.setState({ menu: !menuOpen }),\n  closeMenu: () => this.setState({ menu: false }),\n  goContact,\n  steps,\n  cur: data[i],\n  pct: ((i + 1) / data.length * 100) + '%',\n  panelCls: i % 2 ? 'fa' : 'fb',\n  prev: () => this.setState({ step: (i + data.length - 1) % data.length }),\n  next: () => this.setState({ step: (i + 1) % data.length })\n};\n}\n}\n");
+DC.mount(document.getElementById('dc-root'),"About",{});
+</script>
+<script src="js/site.js"></script>
+</body>
+</html>

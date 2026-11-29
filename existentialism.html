@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Existentialism Beyond Pages — Case Study</title>
+<meta name="description" content="Existentialism Beyond Pages: an interactive web art and projection project. Case study by Yuelin Liu.">
+<link rel="canonical" href="https://yuelinliu.me/existentialism">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Existentialism Beyond Pages — Case Study">
+<meta property="og:description" content="Existentialism Beyond Pages: an interactive web art and projection project. Case study by Yuelin Liu.">
+<meta property="og:url" content="https://yuelinliu.me/existentialism">
+<meta property="og:image" content="https://yuelinliu.me/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F6F8}
+a{color:#0C0C0C;transition:color .15s ease,background-color .15s ease,border-color .15s ease,box-shadow .15s ease,transform .15s ease}
+a:hover{color:#0047FF}
+aside nav a:hover{color:#0047FF !important;transform:translateX(3px)}
+a[style*="background: #D63F2F"]:hover{background:#0C0C0C !important;color:#FFFFFF !important;transform:translateY(-1px)}
+a[style*="border: 1px solid #68DBFF"]:hover{background:#68DBFF !important;color:#0C0C0C !important}
+a[style*="border: 1px solid #0047FF"]:hover{background:#0047FF !important;color:#FFFFFF !important}
+a:focus-visible{outline:2px solid #0047FF;outline-offset:3px}
+.eb-glow{text-shadow:0 0 18px rgba(104,219,255,.45)}
+
+/* === site standards (shared across all case-study pages) === */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+[id]{scroll-margin-top:88px}
+h1,h2,h3{text-wrap:balance}
+p,figcaption,li{text-wrap:pretty}
+img,video{max-width:100%}
+header > div,div:has(> aside){max-width:1440px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+header nav a{padding:12px 0}
+aside nav a{min-height:28px;box-sizing:border-box}
+.skip{position:absolute;left:16px;top:-80px;z-index:100;background:#0C0C0C;color:#FFFFFF !important;padding:12px 16px;border-radius:10px;font-size:14px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none !important;animation:none !important}}
+@media (max-width:820px){
+header > div{padding:8px 16px !important;gap:4px 16px !important}
+header > div > div{display:none !important}
+header > div > a:last-child{margin-left:auto;padding:9px 14px !important}
+header nav{order:3;min-width:0;max-width:100%;flex:1 1 100% !important;flex-wrap:nowrap !important;justify-content:flex-start !important;gap:20px !important;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+header nav::-webkit-scrollbar{display:none}
+[id]{scroll-margin-top:112px}
+div:has(> aside){padding:16px 16px 40px !important;gap:16px !important}
+aside{position:static !important;max-width:none !important;flex-basis:100% !important;padding:18px !important;gap:16px !important}
+aside nav[aria-label="Contents"]{display:none !important}
+main{flex-basis:100% !important;max-width:none !important}
+main > section[style*="padding: 40px"],main > section[style*="padding: 36px"],main > section[style*="padding: 32px"],main > section[style*="padding: 28px"],main > section[style*="padding: 24px 28px"],main > nav[style*="padding: 28px 32px"]{padding:20px !important}
+section > div[style*="padding: 0 48px"]{padding:0 20px 24px !important}
+h1{font-size:clamp(30px,9vw,42px) !important;line-height:1.08 !important}
+h2{font-size:clamp(22px,6.2vw,28px) !important;line-height:1.2 !important}
+[style*="grid-template-columns: repeat(4, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+[style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:minmax(0,1fr) !important}
+[style*="grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr)"]{grid-template-columns:minmax(0,1fr) !important}
+figure:has(> [style*="grid-template-columns: repeat(5, minmax(0, 1fr))"]){overflow-x:auto}
+figure > [style*="grid-template-columns: repeat(5, minmax(0, 1fr))"]{min-width:640px}
+a[href*="youtube.com/watch"] > span[style*="border-radius: 50%"]{width:40px !important;height:40px !important;top:34% !important}
+}
+@media (max-width:820px){[role="img"] + div > span[style*="white-space: nowrap"]{white-space:normal !important;font-size:11px !important;line-height:1.3}}
+
+/* === match home & About (neutral bento) === */
+body{background:#FFFFFF !important}
+header{background:rgba(255,255,255,0.86) !important;border-bottom:none !important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+h1,h2,h3{font-family:'Inter',system-ui,sans-serif !important;font-weight:500 !important;letter-spacing:-0.02em !important}
+a:focus-visible,button:focus-visible{outline:2px solid #0C0C0C !important;outline-offset:3px}
+main > section,main > nav,aside{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){main > section,main > nav,aside{animation:none !important}}
+</style>
+</head>
+<body data-page="Existentialism">
+<div id="dc-root">
+
+<div style="font-family: 'Inter', system-ui, sans-serif; color: #0C0C0C; background: #FFFFFF; min-height: 100vh">
+<a class="skip" href="#main">Skip to content</a>
+
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px)">
+<div style="padding: 12px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+<a href="index.html" style="font-weight: 600; font-size: 17px; text-decoration: none">Yuelin Liu</a>
+<nav aria-label="On this page" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 14px; flex: 1 1 auto">
+<a href="#research" style="text-decoration: none">Research</a>
+<a href="#ideation" style="text-decoration: none">Ideation</a>
+<a href="#prototype" style="text-decoration: none">Prototype</a>
+<a href="#final" style="text-decoration: none">Final product</a>
+<a href="#webart" style="text-decoration: none">Web art</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; padding: 7px 12px; border-radius: 999px; border: 1px solid transparent; background: #F6F6F8"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #0047FF"></span><span>Open to full-time roles · Summer 2027</span></div>
+<a href="index.html#contact" style="background: #D63F2F; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 11px 18px; border-radius: 999px">Contact</a>
+</div>
+</header>
+
+
+<section id="overview" style="position: relative; overflow: hidden; border-bottom: 1px solid rgba(160,211,255,0.16)">
+<img src="assets/img/663232d18633210a346c34e599fed03f.webp" alt="Projection art collage: a visitor standing in a circle of light, labeled Who am I?, Black hole, Been thrown into the world, Formless mass" style="width: 100%; height: 640px; object-fit: cover; display: block; opacity: 0.85">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,22,28,0.35) 0%, rgba(15,22,28,0.2) 40%, rgba(15,22,28,0.96) 100%)"></div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 48px 44px; display: flex; flex-direction: column; gap: 14px; max-width: 1180px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><span style="background: #0047FF; color: #FFFFFF; font-weight: 600; font-size: 15px; border-radius: 999px; padding: 6px 12px">#2</span><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #A0D3FF">WEB ART + PROJECTION ART DESIGN · JAN – APR 2024</span></div>
+<h1 class="eb-glow" style="margin: 0; font-size: 64px; line-height: 1.02; font-weight: 600; letter-spacing: -0.02em; color: #FFFFFF">Existentialism Beyond Pages</h1>
+<div style="font-size: 22px; font-weight: 500; letter-spacing: 0.32em; color: #C2E3FF">A visual journey into existentialism</div>
+<p style="margin: 6px 0 0; font-size: 18px; line-height: 1.55; color: #D4EFFF; max-width: 760px">An interactive installation and web art piece that turns a hard philosophy book into something you can see, touch and feel.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 6px">
+<a href="https://youtu.be/Fv7VjkJFpvk" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; background: #D63F2F; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 13px 20px; border-radius: 999px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>Watch the video demo</a>
+<a href="https://ulin23.github.io/mtwentiethree/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid #68DBFF; color: #68DBFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 12px 20px; border-radius: 999px">Explore the web art ↗</a>
+</div>
+</div>
+</section>
+
+<div style="max-width: 1440px; margin: 0 auto; padding: 40px 32px 56px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; box-sizing: border-box">
+
+<aside style="flex: 1 1 240px; max-width: 280px; position: sticky; top: 88px; background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 24px; display: flex; flex-direction: column; gap: 24px; box-sizing: border-box; max-height: calc(100vh - 108px); overflow-y: auto">
+<a href="index.html#archive" style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; text-decoration: none; min-height: 44px; color: #0C0C0C"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>Archive</a>
+<nav aria-label="Contents" style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #0047FF; padding-bottom: 6px">CONTENTS</div>
+<a href="#research" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #44525E; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #C2362A; min-width: 20px">01</span><span>Background &amp; research</span></a><a href="#ideation" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #44525E; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #C2362A; min-width: 20px">02</span><span>Ideation</span></a><a href="#prototype" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #44525E; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #C2362A; min-width: 20px">03</span><span>Sketch &amp; prototype</span></a><a href="#final" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #44525E; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #C2362A; min-width: 20px">04</span><span>Final product</span></a><a href="#webart" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #44525E; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #C2362A; min-width: 20px">05</span><span>Web art interaction</span></a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #E0E0E4; padding-top: 20px">
+<div style="font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #0047FF">PROJECT INFO</div>
+<div><div style="font-size: 12px; color: #5E6C79">Type</div><div style="font-size: 14px; font-weight: 600; line-height: 1.45; padding-top: 2px; color: #0C0C0C">Web art + projection art design</div></div><div><div style="font-size: 12px; color: #5E6C79">Date</div><div style="font-size: 14px; font-weight: 600; line-height: 1.45; padding-top: 2px; color: #0C0C0C">Jan – Apr 2024</div></div><div><div style="font-size: 12px; color: #5E6C79">Role</div><div style="font-size: 14px; font-weight: 600; line-height: 1.45; padding-top: 2px; color: #0C0C0C">Interaction designer</div></div><div><div style="font-size: 12px; color: #5E6C79">Tools</div><div style="font-size: 14px; font-weight: 600; line-height: 1.45; padding-top: 2px; color: #0C0C0C">TouchDesigner · HTML / CSS / JavaScript</div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<a href="https://youtu.be/Fv7VjkJFpvk" target="_blank" rel="noopener" style="display: inline-flex; justify-content: center; align-items: center; gap: 8px; background: #D63F2F; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; padding: 12px 16px; border-radius: 999px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>Video demo</a>
+<a href="https://ulin23.github.io/mtwentiethree/" target="_blank" rel="noopener" style="display: inline-flex; justify-content: center; align-items: center; gap: 8px; border: 1px solid #0047FF; color: #0047FF; text-decoration: none; font-size: 13px; font-weight: 600; padding: 11px 16px; border-radius: 999px">Web art ↗</a>
+</div>
+</aside>
+
+<main id="main" style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+
+
+<section aria-label="At a glance" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 24px 28px; display: flex; flex-direction: column; gap: 14px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #C2362A">AT A GLANCE</div><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px"><div style="background: #FFFFFF; border: 1px solid transparent; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #086A97">THE PROBLEM</div><div style="font-size: 14px; line-height: 1.55; color: #44525E">Philosophy books lose readers in abstract ideas. Reading alone rarely makes existentialism feel real.</div></div><div style="background: #FFFFFF; border: 1px solid transparent; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #086A97">THE GOAL</div><div style="font-size: 14px; line-height: 1.55; color: #44525E">Turn one idea, “existence precedes essence,” into something people feel, through web art and projection mapping.</div></div><div style="background: #FFFFFF; border: 1px solid transparent; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #086A97">MY ROLE</div><div style="font-size: 14px; line-height: 1.55; color: #44525E">Interaction designer. Concept, user research, experience design, web art (HTML/CSS/JavaScript) and TouchDesigner projection.</div></div><div style="background: #FFFFFF; border: 1px solid transparent; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #086A97">TIMELINE</div><div style="font-size: 14px; line-height: 1.55; color: #44525E">Jan – Apr 2024</div></div></div></section>
+
+
+
+<section id="research" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 26px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #C2362A">01</div>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.05; font-weight: 600; color: #0047FF">Background &amp; research</h2>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<img src="assets/img/9abce55ba04d250f4015f480ed9e4bfe.webp" alt="Book cover: At the Existentialist Café by Sarah Bakewell" style="flex: 0 0 auto; width: 200px; max-width: 100%; border-radius: 10px; display: block; align-self: flex-start; box-shadow: 0 12px 28px rgba(15,22,28,0.18)">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #C2362A">Where it started</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.65; color: #44525E"><em style="color: #0C0C0C">At the Existentialist Café</em> is meant for beginners, but I still got lost in its abstract ideas. So I set out to make them easier to grasp.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<div style="background: #FFFFFF; color: #0C0C0C; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #0047FF">1. WHY EXISTENTIALISM?</div><div style="font-size: 14px; line-height: 1.6"><b style="color: #0047FF">Existentialism is about human existence</b>, making it relevant across various disciplines. Its principles have significantly influenced fields such as psychotherapy and education, offering insights into personal choice, responsibility, and growth.</div></div>
+<div style="background: #FFFFFF; color: #0C0C0C; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 13px; font-weight: 600; letter-spacing: 0.12em; color: #0047FF">2. WHAT IS THE CHALLENGE?</div><div style="font-size: 14px; line-height: 1.6">Philosophical literature often conveys abstract ideas in ways that fail to engage readers effectively. <b style="color: #0047FF">The challenge</b>, I realized, is not just the complexity of the ideas but <b style="color: #0047FF">their presentation and accessibility</b>.</div></div>
+</div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600; color: #C2362A">How people usually learn it</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; align-items: stretch">
+<div style="border: 1px solid rgba(160,211,255,0.22); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 8px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #0047FF">THE USUAL WAY</div><div style="font-size: 15px; line-height: 1.6; color: #0C0C0C">Lots of <b style="color: #086A97">reading</b>, then <b style="color: #086A97">discussion</b>.</div></div>
+<div style="background: rgba(242,89,75,0.08); border: 1px solid rgba(242,89,75,0.45); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #C2362A">PROBLEMS</div>
+<div style="font-size: 14px; line-height: 1.55; color: #5E1E17">Abstract, counterintuitive ideas overwhelm readers.</div>
+<div style="font-size: 14px; line-height: 1.55; color: #5E1E17">Reading alone often lacks engagement, limiting knowledge retention and applying existential ideas in everyday life.</div></div>
+<div style="background: rgba(0,71,255,0.06); border: 1px solid rgba(0,71,255,0.3); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #086A97">SOLUTIONS</div>
+<div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">Embrace <b>non-traditional</b> methods that align with existentialism’s counterintuitive nature.</div>
+<div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">Use <b>visualization</b> to inspire learning and sharpen critical thinking.</div></div>
+</div>
+<div style="font-size: 13px; font-style: italic; color: #0047FF; padding: 2px 4px">So I picked two mediums anyone can step into:</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px">
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #0047FF; border-radius: 14px; padding: 18px"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: #F6F6F8; color: #0047FF; font-weight: 600; display: flex; align-items: center; justify-content: center">1</span><div><div style="font-size: 18px; font-weight: 600; color: #FFFFFF">Web Art</div><div style="font-size: 14px; line-height: 1.5; color: #DDEAFF">Websites have the same mass-communication power as books.</div></div></div>
+<div style="display: flex; gap: 14px; align-items: flex-start; background: #0047FF; border-radius: 14px; padding: 18px"><span style="flex: none; width: 34px; height: 34px; border-radius: 50%; background: #F6F6F8; color: #0047FF; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span><div><div style="font-size: 18px; font-weight: 600; color: #FFFFFF">Projection Art</div><div style="font-size: 14px; line-height: 1.5; color: #DDEAFF">Projections can achieve an immersive visual experience.</div></div></div>
+</div>
+</div>
+</section>
+
+
+<section id="ideation" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #C2362A">02</div>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.05; font-weight: 600; color: #0047FF">Ideation</h2>
+<p style="margin: 6px 0 0; font-size: 16px; line-height: 1.6; color: #44525E; max-width: 760px">One big idea from the book, built into every step of the journey.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch; background: #FFFFFF; color: #0C0C0C; border-radius: 18px; overflow: hidden">
+<img loading="lazy" decoding="async" src="assets/img/45eec77b995a55c13058140b3d7180bd.webp" alt="Jean-Paul Sartre in profile with his pipe, smoke rising" style="flex: 0 0 auto; width: 220px; max-width: 100%; object-fit: cover; object-position: 35% 65%; display: block; background: #000">
+<div style="flex: 1 1 420px; min-width: 0; padding: 24px 24px 24px 4px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #0047FF">I. CONCEPTUAL FRAMEWORK</div>
+<div style="font-size: 28px; font-weight: 600; font-style: italic; color: #0047FF">EXISTENCE PRECEDES ESSENCE</div>
+<p style="margin: 0; font-size: 14px; line-height: 1.6; color: #333333">Sartre summed up existentialism in three words: <b style="color: #CB3527">“Existence precedes essence.”</b> In other words, we exist first, then decide who we are.</p>
+<div style="background: #F6F6F8; border-left: 4px solid #CB3527; border-radius: 8px; padding: 14px 16px; font-size: 17px; line-height: 1.55; font-weight: 600">“Having been ‘thrown’ into <span style="color: #CB3527">[1]</span> the world <span style="color: #CB3527">[2]</span>, we constantly create and recreate <span style="color: #CB3527">[3]</span> our own essence <span style="color: #CB3527">[4]</span> as our lives unfold.” <span style="display: block; font-size: 13px; font-weight: 500; color: #44525E; padding-top: 6px">— Sarah Bakewell</span></div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(300px, calc(50% - 7px)), 1fr)); gap: 14px">
+
+<div style="border: 1px solid transparent; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF">
+<div style="padding: 14px 18px; background: rgba(0,71,255,0.08); border-bottom: 1px solid #E0E0E4; font-size: 15px; font-weight: 600; letter-spacing: 0.04em; color: #0C0C0C">[1] Thrown into</div>
+<div style="padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start">
+<img loading="lazy" decoding="async" src="assets/img/009799248e816ef2e82c0993a67d093d.webp" alt="Martin Heidegger" style="flex: none; width: 76px; height: 76px; border-radius: 50%; object-fit: cover; display: block; filter: grayscale(1); border: 2px solid #C9D7E6">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #C2362A">INSPIRATION</div><div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">“As human beings, … we are always already thrown into this world and participating in it. ‘Being thrown into’ is our definite starting point.”</div><div style="font-size: 12px; font-style: italic; color: #0047FF">— Martin Heidegger</div></div>
+</div>
+<div style="padding: 0 18px 18px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #086A97">IN THE DESIGN</div>
+<div style="font-size: 13px; line-height: 1.45; color: #44525E; display: flex; gap: 8px"><span style="color: #086A97">◆</span><span>Formless mass before entering the world</span></div><div style="font-size: 13px; line-height: 1.45; color: #44525E; display: flex; gap: 8px"><span style="color: #086A97">◆</span><span>Time-travel VFX that emulates being “thrown into” it</span></div>
+</div>
+</div>
+
+<div style="border: 1px solid transparent; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF">
+<div style="padding: 14px 18px; background: rgba(0,71,255,0.08); border-bottom: 1px solid #E0E0E4; font-size: 15px; font-weight: 600; letter-spacing: 0.04em; color: #0C0C0C">[2] The world</div>
+<div style="padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start">
+<img loading="lazy" decoding="async" src="assets/img/009799248e816ef2e82c0993a67d093d.webp" alt="Martin Heidegger" style="flex: none; width: 76px; height: 76px; border-radius: 50%; object-fit: cover; display: block; filter: grayscale(1); border: 2px solid #C9D7E6">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #C2362A">INSPIRATION</div><div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">“All earthly existence is a ‘being-with,’ or Mitsein, and we live with others in a ‘with-world,’ or Mitwelt.”</div><div style="font-size: 12px; font-style: italic; color: #0047FF">— Martin Heidegger</div></div>
+</div>
+<div style="padding: 0 18px 18px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #086A97">IN THE DESIGN</div>
+<div style="font-size: 13px; line-height: 1.45; color: #44525E; display: flex; gap: 8px"><span style="color: #086A97">◆</span><span>A 1-minute timer, because our life is limited</span></div><div style="font-size: 13px; line-height: 1.45; color: #44525E; display: flex; gap: 8px"><span style="color: #086A97">◆</span><span>Ambient music for a multi-sensory experience</span></div>
+</div>
+</div>
+
+<div style="border: 1px solid transparent; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF">
+<div style="padding: 14px 18px; background: rgba(0,71,255,0.08); border-bottom: 1px solid #E0E0E4; font-size: 15px; font-weight: 600; letter-spacing: 0.04em; color: #0C0C0C">[3] Create and recreate</div>
+<div style="padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start">
+<img loading="lazy" decoding="async" src="assets/img/e4b5dc06cbb19edd787ec41985053d77.webp" alt="Edmund Husserl" style="flex: none; width: 76px; height: 76px; border-radius: 50%; object-fit: cover; display: block; filter: grayscale(1); border: 2px solid #C9D7E6">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #C2362A">INSPIRATION</div><div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">“Our mind has intentionality, which throws ourselves out into the world, arriving at places that are not our own.”</div><div style="font-size: 12px; font-style: italic; color: #0047FF">— Edmund Husserl</div></div>
+</div>
+<div style="padding: 0 18px 18px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #086A97">IN THE DESIGN</div>
+<div style="font-size: 13px; line-height: 1.45; color: #44525E; display: flex; gap: 8px"><span style="color: #086A97">◆</span><span>Interactive elements</span></div><div style="font-size: 13px; line-height: 1.45; color: #44525E; display: flex; gap: 8px"><span style="color: #086A97">◆</span><span>Elements that change, to emulate creating and recreating</span></div>
+</div>
+</div>
+
+<div style="border: 1px solid transparent; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; background: #FFFFFF">
+<div style="padding: 14px 18px; background: rgba(0,71,255,0.08); border-bottom: 1px solid #E0E0E4; font-size: 15px; font-weight: 600; letter-spacing: 0.04em; color: #0C0C0C">[4] Our own essence</div>
+<div style="padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start">
+<img loading="lazy" decoding="async" src="assets/img/a15f146017eade21315324aa9bd06398.webp" alt="Simone de Beauvoir" style="flex: none; width: 76px; height: 76px; border-radius: 50%; object-fit: cover; display: block; filter: grayscale(1); border: 2px solid #C9D7E6">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #C2362A">INSPIRATION</div><div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">“If we are our mind, then there is no predetermined ‘essence’ because we are always changing — we are a ‘self-processing’ work of art; that’s what defines us.”</div><div style="font-size: 12px; font-style: italic; color: #0047FF">— Simone de Beauvoir</div></div>
+</div>
+<div style="padding: 0 18px 18px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 11px; font-weight: 600; letter-spacing: 0.12em; color: #086A97">IN THE DESIGN</div>
+<div style="font-size: 13px; line-height: 1.45; color: #44525E; display: flex; gap: 8px"><span style="color: #086A97">◆</span><span>An unpredictable shape that stands for your essence</span></div>
+</div>
+</div>
+
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; border: 1px solid rgba(0,71,255,0.25); border-radius: 16px; padding: 18px 20px; background: rgba(0,71,255,0.05)">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #0047FF">II. ELEMENTS SELECTION</div>
+<div style="font-size: 20px; font-weight: 600; color: #C2362A">PROJECTOR + SCREEN</div>
+<div style="flex: 1 1 360px; font-size: 14px; line-height: 1.55; color: #0C0C0C"><b>Digital reflection:</b> by combining projection and screen, the reading journey of existentialism becomes an immersive experience.</div>
+</div>
+</section>
+
+
+<section id="prototype" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #C2362A">03</div>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.05; font-weight: 600; color: #0047FF">Sketch &amp; prototype</h2>
+</div>
+<div style="font-size: 18px; font-weight: 600; color: #0C0C0C">Projection installation</div>
+<img loading="lazy" decoding="async" src="assets/img/efdeeded882cffa1939b0319b4170bb3.webp" alt="Projection installation sequence under one projector: 1-1 screen mirroring and projection of the formless mass before creation around a human figure, 1-2 being thrown into the world, 2-1 colorful café video over a black-and-white café photo, 2-2 the black hole" style="width: 100%; border-radius: 14px; display: block; border: 1px solid transparent; background: #FFFFFF">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px">
+<div style="background: rgba(242,89,75,0.08); border: 1px solid rgba(242,89,75,0.4); border-radius: 12px; padding: 14px; font-size: 13px; line-height: 1.55; color: #5E1E17"><b style="color: #7A1F16">1-1 ·</b> A projection and a screen mirroring are combined to give users an immersive “God’s perspective.”</div>
+<div style="background: rgba(242,89,75,0.08); border: 1px solid rgba(242,89,75,0.4); border-radius: 12px; padding: 14px; font-size: 13px; line-height: 1.55; color: #5E1E17"><b style="color: #7A1F16">1-2 ·</b> No interaction on purpose: we don’t choose how we enter the world.</div>
+<div style="background: rgba(242,89,75,0.08); border: 1px solid rgba(242,89,75,0.4); border-radius: 12px; padding: 14px; font-size: 13px; line-height: 1.55; color: #5E1E17"><b style="color: #7A1F16">2-1 · 2-2 ·</b> The screen plays a montage while the projection uses motion capture for spatial interaction: an ever-evolving inner world.</div>
+</div>
+<div style="font-size: 18px; font-weight: 600; color: #0C0C0C; padding-top: 6px">Web art</div>
+<div style="width: 100%; overflow-x: auto; border-radius: 14px; border: 1px solid transparent; background: #FFFFFF"><img loading="lazy" decoding="async" src="assets/img/1e79848b8ce0dc8f82d7878c5be37d7d.webp" alt="Web art prototype flow: Webpage 1-1 Existentialist Café with music and collage art, the Who Am I? link leads to 1-2 time-travel animation, then 2-1 with a one-minute timer that automatically changes to 2-2, a black hole behind a rotating Earth" style="width: 100%; min-width: 900px; display: block"></div>
+</section>
+
+
+<section id="final" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #C2362A">04 · INSTALLATION AND WEB DESIGN</div>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.05; font-weight: 600; color: #0047FF">Final product</h2>
+<p style="margin: 6px 0 0; font-size: 16px; line-height: 1.6; color: #44525E; max-width: 760px">Behind-the-scenes of the projection and web art, and the final visuals that bring the immersive existentialism reading experience to life.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 18px; font-weight: 600; color: #0C0C0C">I. Projection device setup</div>
+<img loading="lazy" decoding="async" src="assets/img/7950fb8746b49826dcf40f2cb57c5ef4.webp" alt="Projection device setup: screen, projector, filming camera and a participant standing in the projected light" style="width: 100%; border-radius: 14px; display: block">
+</div>
+<div style="flex: 1.3 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 18px; font-weight: 600; color: #0C0C0C">Final projections</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+
+<figure style="margin: 0; position: relative; border-radius: 12px; overflow: hidden; border: 1px solid transparent; background: #FFFFFF">
+<img loading="lazy" decoding="async" src="assets/img/471867e99bb304513013c8eb637639e7.webp" alt="Formless mass before existence" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 10px; background: linear-gradient(180deg, transparent, rgba(15,22,28,0.92)); display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #086A97">#1-1</span><span style="font-size: 13px; font-weight: 600; color: #FFFFFF">Formless mass before existence</span></figcaption>
+</figure>
+
+<figure style="margin: 0; position: relative; border-radius: 12px; overflow: hidden; border: 1px solid transparent; background: #FFFFFF">
+<img loading="lazy" decoding="async" src="assets/img/77cf0c795915f6b7e9787434ee5b47b3.webp" alt="Being thrown into the world" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 10px; background: linear-gradient(180deg, transparent, rgba(15,22,28,0.92)); display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #086A97">#1-2</span><span style="font-size: 13px; font-weight: 600; color: #FFFFFF">Being thrown into the world</span></figcaption>
+</figure>
+
+<figure style="margin: 0; position: relative; border-radius: 12px; overflow: hidden; border: 1px solid transparent; background: #FFFFFF">
+<img loading="lazy" decoding="async" src="assets/img/cc322705664cf654326633a0fb9cc765.webp" alt="Interactive “burning” café" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 10px; background: linear-gradient(180deg, transparent, rgba(15,22,28,0.92)); display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #086A97">#2-1</span><span style="font-size: 13px; font-weight: 600; color: #FFFFFF">Interactive “burning” café</span></figcaption>
+</figure>
+
+<figure style="margin: 0; position: relative; border-radius: 12px; overflow: hidden; border: 1px solid transparent; background: #FFFFFF">
+<img loading="lazy" decoding="async" src="assets/img/bdd1e29c55e780f0b416a62ff2c52fd3.webp" alt="A black hole in the universe" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block">
+<figcaption style="position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 10px; background: linear-gradient(180deg, transparent, rgba(15,22,28,0.92)); display: flex; flex-direction: column; gap: 2px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.1em; color: #086A97">#2-2</span><span style="font-size: 13px; font-weight: 600; color: #FFFFFF">A black hole in the universe</span></figcaption>
+</figure>
+
+</div>
+<div style="font-size: 12px; color: #0047FF">The interactive “burning” café uses motion capture in TouchDesigner.</div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px">
+<figure style="margin: 0; grid-column: span 2; grid-row: span 2; position: relative; border-radius: 12px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/db733a6aa1c22c5e265cca0c62103b9a.webp" alt="A visitor faces a glowing blue sphere" style="width: 100%; height: 100%; min-height: 360px; object-fit: cover; display: block"><figcaption style="position: absolute; right: 14px; top: 14px; max-width: 220px; text-align: right; font-size: 14px; line-height: 1.45; color: #FFFFFF">We embark on a journey to understand who we are.</figcaption><figcaption style="position: absolute; right: 14px; bottom: 14px; max-width: 220px; text-align: right; font-size: 14px; line-height: 1.45; color: #FFFFFF">We want to have a dialogue between the self and the universe.</figcaption></figure>
+<figure style="margin: 0; border-radius: 12px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/9fe8b5ca7b74e07e80cc9c27cfec4935.webp" alt="Visitor watching the café montage" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"></figure>
+<figure style="margin: 0; border-radius: 12px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/68b19b5e16e2facd48d2fd92e48d770d.webp" alt="Overhead view of the projected café" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"></figure>
+<figure style="margin: 0; grid-column: span 2; position: relative; border-radius: 12px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/cbee0fb72f9857187f6d3f0e1f0f4428.webp" alt="Visitor inside the glitching café projection" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block"><figcaption style="position: absolute; right: 14px; top: 14px; max-width: 220px; text-align: right; font-size: 14px; line-height: 1.45; color: #FFFFFF">We dance with the shadow of our own making.</figcaption><figcaption style="position: absolute; right: 14px; bottom: 14px; max-width: 220px; text-align: right; font-size: 14px; line-height: 1.45; color: #FFFFFF">We have limited time to create our essence.</figcaption></figure>
+<figure style="margin: 0; border-radius: 12px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/e4453f1b55e00ddc4f06411b37e54c27.webp" alt="Visitor in front of an exploding star" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"></figure>
+<figure style="margin: 0; border-radius: 12px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/29ec655830fe2346dac658efce702d3c.webp" alt="Light streaks across the floor" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"></figure>
+<figure style="margin: 0; border-radius: 12px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/6669f77ef6d8619ee4fce5a09cdedae4.webp" alt="Visitor before the black hole projection" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"></figure>
+<figure style="margin: 0; position: relative; border-radius: 12px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/1dea77c6ae284bcb74c70d970ef59823.webp" alt="The Earth projected on the floor" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"><figcaption style="position: absolute; right: 12px; top: 12px; text-align: right; font-size: 14px; line-height: 1.4; color: #FFFFFF">Time’s up.<br><span style="color: #086A97">What’s next?</span></figcaption></figure>
+</div>
+</section>
+
+
+<section id="webart" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #C2362A">05</div>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.05; font-weight: 600; color: #0047FF">Web art interaction process</h2>
+<p style="margin: 6px 0 0; font-size: 16px; line-height: 1.6; color: #44525E; max-width: 680px">Four pages. Each one is an idea you feel, not read.</p>
+</div>
+<a href="https://ulin23.github.io/mtwentiethree/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid #0047FF; color: #0047FF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 12px 18px; border-radius: 999px">Explore the website ↗</a>
+</div>
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; border-top: 1px solid #E0E0E4; padding-top: 22px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span style="font-size: 13px; font-weight: 600; color: #0C0C0C; background: #68DBFF; border-radius: 6px; padding: 3px 8px">PAGE 1-1</span><span style="font-size: 16px; font-weight: 600; color: #0C0C0C; letter-spacing: 0.02em">Before the “real world”</span></div>
+<img loading="lazy" decoding="async" src="assets/img/8a9989ddc5f129a9ef9f87fe691493be.webp" alt="Web art page 1-1: Before the “real world”" style="width: 100%; border-radius: 12px; display: block; border: 1px solid transparent; background: #FFFFFF">
+<img loading="lazy" decoding="async" src="assets/img/39e280bf06cb03f558b7a946a3040b80.webp" alt="Web art page 1-1, scrolled down: a glowing circle over a starry background asking What Do I Do?" style="width: 100%; border-radius: 12px; display: block; border: 1px solid transparent; background: #FFFFFF">
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 35px">
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">1 · Hidden title</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Click the title to reveal the subtitle.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">2 · Collage art</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Images tied to existentialism.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">3 · Interactive elements</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">The art represents the “real world”; the interactive elements are what let users interact with it.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">4 · Cursor spotlight</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; color: #0C0C0C; background: #A0D3FF; border-radius: 999px; padding: 2px 7px">JS</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">A “spotlight” cursor shows our subjective view of the world.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">5 · Reflected collage art</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">A mirror image for how we reflect inward.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">6 · Gradient background</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; color: #0C0C0C; background: #A0D3FF; border-radius: 999px; padding: 2px 7px">JS</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">It darkens as you scroll, pulling you inward.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">7 · The door to the “real world”</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; color: #0C0C0C; background: #A0D3FF; border-radius: 999px; padding: 2px 7px">JS</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Hover “What Do I Do?” to reveal “Who Am I?” Click to move on.</div>
+</div>
+
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; border-top: 1px solid #E0E0E4; padding-top: 22px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span style="font-size: 13px; font-weight: 600; color: #0C0C0C; background: #68DBFF; border-radius: 6px; padding: 3px 8px">PAGE 1-2</span><span style="font-size: 16px; font-weight: 600; color: #0C0C0C; letter-spacing: 0.02em">Thrown into the “real world”</span></div>
+<img loading="lazy" decoding="async" src="assets/img/36f62e13d6949c58fe249360f6143691.webp" alt="Web art page 1-2: Thrown into the “real world”" style="width: 100%; border-radius: 12px; display: block; border: 1px solid transparent; background: #FFFFFF">
+
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 35px">
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">Animated time-travel video</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Opens with Heidegger’s line, “Being thrown into the world is our definite starting point…” You’ve arrived.</div>
+</div>
+
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; border-top: 1px solid #E0E0E4; padding-top: 22px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span style="font-size: 13px; font-weight: 600; color: #0C0C0C; background: #68DBFF; border-radius: 6px; padding: 3px 8px">PAGE 2-1</span><span style="font-size: 16px; font-weight: 600; color: #0C0C0C; letter-spacing: 0.02em">Living in the “real world”</span></div>
+<img loading="lazy" decoding="async" src="assets/img/64b94770fa38becb48272f0b07356a75.webp" alt="Web art page 2-1: Living in the “real world”" style="width: 100%; border-radius: 12px; display: block; border: 1px solid transparent; background: #FFFFFF">
+
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 35px">
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">1 · No way to go backward</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; color: #0C0C0C; background: #A0D3FF; border-radius: 999px; padding: 2px 7px">JS</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Click “Go Back” and a warning pops up: life has no undo.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">2 · Recreate essence</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; color: #0C0C0C; background: #A0D3FF; border-radius: 999px; padding: 2px 7px">JS</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Use the buttons to reshape and rename your “identity.”</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">3 · One-minute timer</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Life is short. After a minute, the page moves on without you.</div>
+</div>
+
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; border-top: 1px solid #E0E0E4; padding-top: 22px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span style="font-size: 13px; font-weight: 600; color: #0C0C0C; background: #68DBFF; border-radius: 6px; padding: 3px 8px">PAGE 2-2</span><span style="font-size: 16px; font-weight: 600; color: #0C0C0C; letter-spacing: 0.02em">The end, and a new start</span></div>
+<img loading="lazy" decoding="async" src="assets/img/853f34e4060ac61b9be72b152f244fcb.webp" alt="Web art page 2-2: The end, and a new start" style="width: 100%; border-radius: 12px; display: block; border: 1px solid transparent; background: #FFFFFF">
+
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding-top: 35px">
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">1 · The answer to “Who am I?”</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Living in the “real world” is what gave you your essence.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">2 · Black hole</span><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.06em; color: #0C0C0C; background: #A0D3FF; border-radius: 999px; padding: 2px 7px">JS</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">Hover to reveal it. It ends everything and sends you back to page 1-1.</div>
+</div>
+
+<div style="background: rgba(0,71,255,0.05); border: 1px solid rgba(0,71,255,0.18); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px"><span style="font-size: 14px; font-weight: 600; color: #0C0C0C">3 · The universe</span></div>
+<div style="font-size: 13px; line-height: 1.5; color: #44525E">A looping universe: vast, and still searching for meaning.</div>
+</div>
+
+</div>
+</div>
+
+</section>
+
+<nav aria-label="Next project" style="border: 1px solid transparent; border-radius: 32px; padding: 28px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; background: #F6F6F8">
+<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #0047FF">NEXT · ARCHIVE</div><div style="font-size: 22px; font-weight: 600">Luxury Handbag Shopping Experience</div><div style="font-size: 14px; color: #0047FF">Removing the awkward price question</div></div>
+<a href="handbag.html" style="display: inline-flex; align-items: center; gap: 8px; background: #D63F2F; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 13px 20px; border-radius: 999px">View next case study <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
+</nav>
+</main>
+</div>
+</div>
+</div>
+
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luxury Handbag Shopping Experience — Case Study</title>
+<meta name="description" content="Luxury handbag shopping experience: a retail service design concept. Case study by Yuelin Liu.">
+<link rel="canonical" href="https://yuelinliu.me/handbag">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Luxury Handbag Shopping Experience — Case Study">
+<meta property="og:description" content="Luxury handbag shopping experience: a retail service design concept. Case study by Yuelin Liu.">
+<meta property="og:url" content="https://yuelinliu.me/handbag">
+<meta property="og:image" content="https://yuelinliu.me/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F6F6F8}
+a{color:#0C0C0C;transition:color .15s ease,background-color .15s ease,border-color .15s ease,box-shadow .15s ease,transform .15s ease}
+a:hover{color:#8C4637}
+aside nav a:hover{color:#CE3124 !important;transform:translateX(3px)}
+a[style*="background: #590902"]:hover{background:#CE3124 !important;color:#FFFFFF !important;transform:translateY(-1px)}
+a:focus-visible{outline:2px solid #8C4637;outline-offset:3px}
+a[style*="background: #CE3124"]:hover{background:#FFFFFF !important;color:#590902 !important;transform:translateY(-1px)}
+a[style*="border: 1px solid #FFD7D4"]:hover{background:#FFD7D4 !important;color:#590902 !important}
+.hb-glow{text-shadow:none}
+
+/* === site standards (shared across all case-study pages) === */
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility}
+[id]{scroll-margin-top:88px}
+h1,h2,h3{text-wrap:balance}
+p,figcaption,li{text-wrap:pretty}
+img,video{max-width:100%}
+header > div,div:has(> aside){max-width:1440px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+header nav a{padding:12px 0}
+aside nav a{min-height:28px;box-sizing:border-box}
+.skip{position:absolute;left:16px;top:-80px;z-index:100;background:#0C0C0C;color:#FFFFFF !important;padding:12px 16px;border-radius:10px;font-size:14px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none !important;animation:none !important}}
+@media (max-width:820px){
+header > div{padding:8px 16px !important;gap:4px 16px !important}
+header > div > div{display:none !important}
+header > div > a:last-child{margin-left:auto;padding:9px 14px !important}
+header nav{order:3;min-width:0;max-width:100%;flex:1 1 100% !important;flex-wrap:nowrap !important;justify-content:flex-start !important;gap:20px !important;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+header nav::-webkit-scrollbar{display:none}
+[id]{scroll-margin-top:112px}
+div:has(> aside){padding:16px 16px 40px !important;gap:16px !important}
+aside{position:static !important;max-width:none !important;flex-basis:100% !important;padding:18px !important;gap:16px !important}
+aside nav[aria-label="Contents"]{display:none !important}
+main{flex-basis:100% !important;max-width:none !important}
+main > section[style*="padding: 40px"],main > section[style*="padding: 36px"],main > section[style*="padding: 32px"],main > section[style*="padding: 28px"],main > section[style*="padding: 24px 28px"],main > nav[style*="padding: 28px 32px"]{padding:20px !important}
+section > div[style*="padding: 0 48px"]{padding:0 20px 24px !important}
+h1{font-size:clamp(30px,9vw,42px) !important;line-height:1.08 !important}
+h2{font-size:clamp(22px,6.2vw,28px) !important;line-height:1.2 !important}
+[style*="grid-template-columns: repeat(4, minmax(0, 1fr))"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+[style*="grid-template-columns: repeat(3, minmax(0, 1fr))"]{grid-template-columns:minmax(0,1fr) !important}
+[style*="grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr)"]{grid-template-columns:minmax(0,1fr) !important}
+figure:has(> [style*="grid-template-columns: repeat(5, minmax(0, 1fr))"]){overflow-x:auto}
+figure > [style*="grid-template-columns: repeat(5, minmax(0, 1fr))"]{min-width:640px}
+a[href*="youtube.com/watch"] > span[style*="border-radius: 50%"]{width:40px !important;height:40px !important;top:34% !important}
+}
+@media (max-width:820px){[role="img"] + div > span[style*="white-space: nowrap"]{white-space:normal !important;font-size:11px !important;line-height:1.3}}
+
+/* === match home & About (neutral bento) === */
+body{background:#FFFFFF !important}
+header{background:rgba(255,255,255,0.86) !important;border-bottom:none !important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+h1,h2,h3{font-family:'Inter',system-ui,sans-serif !important;font-weight:500 !important;letter-spacing:-0.02em !important}
+a:focus-visible,button:focus-visible{outline:2px solid #0C0C0C !important;outline-offset:3px}
+main > section,main > nav,aside{animation:rise .7s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){main > section,main > nav,aside{animation:none !important}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}</style>
+</head>
+<body data-page="Handbag">
+<div id="dc-root">
+
+<div style="font-family: 'Inter', system-ui, sans-serif; color: #0C0C0C; background: linear-gradient(180deg, #F6F6F8 0%, #E0E0E4 100%); min-height: 100vh">
+<a class="skip" href="#main">Skip to content</a>
+
+<header style="position: sticky; top: 0; z-index: 20; background: rgba(255,255,255,0.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px)">
+<div style="padding: 12px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px">
+<a href="index.html" style="font-weight: 600; font-size: 17px; text-decoration: none">Yuelin Liu</a>
+<nav aria-label="On this page" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 14px; flex: 1 1 auto">
+<a href="#problem" style="text-decoration: none">Problem</a>
+<a href="#journey" style="text-decoration: none">Journey</a>
+<a href="#design" style="text-decoration: none">Design</a>
+<a href="#cards" style="text-decoration: none">RFID cards</a>
+<a href="#mirror" style="text-decoration: none">Smart mirror</a>
+<a href="#service" style="text-decoration: none">Service</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 8px; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; padding: 7px 12px; border-radius: 999px; border: 1px solid transparent; background: #F6F6F8"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #CE3124"></span><span>Open to full-time roles · Summer 2027</span></div>
+<a href="index.html#contact" style="background: #590902; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 11px 18px; border-radius: 999px">Contact</a>
+</div>
+</header>
+
+
+<section id="overview" style="position: relative; overflow: hidden; border-bottom: 1px solid #E0E0E4; background: #2A0603">
+<img src="assets/img/508a6909502aa4ecb73045be0fe35999.webp" alt="THE ROW store with a burgundy tote bag, an RFID bag-charm pendant and a smart mirror" style="width: 100%; height: 700px; object-fit: cover; display: block; opacity: 0.9">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(42,6,3,0.25) 0%, rgba(42,6,3,0.15) 35%, rgba(42,6,3,0.94) 100%)"></div>
+<div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 48px 44px; display: flex; flex-direction: column; gap: 14px; max-width: 1180px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px"><span style="background: #CE3124; color: #FFFFFF; font-weight: 600; font-size: 15px; border-radius: 999px; padding: 6px 12px">#4</span><span style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; color: #FFD7D4">INTERACTIVE + USER EXPERIENCE DESIGN · MAR – JUL 2024</span></div>
+<h1 class="hb-glow" style="margin: 0; font-size: 64px; line-height: 1.02; font-weight: 600; letter-spacing: -0.02em; color: #FFFFFF; max-width: 980px">Enhancing Luxury Handbag Shopping Experience</h1>
+<div style="font-size: 22px; font-weight: 500; letter-spacing: 0.32em; color: #FFD7D4">EXPLORE LUXURY, PRIVATELY</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 6px">
+<a href="#cards" style="display: inline-flex; align-items: center; background: #CE3124; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 13px 20px; border-radius: 999px">RFID product cards</a>
+<a href="#mirror" style="display: inline-flex; align-items: center; border: 1px solid transparent; color: #0C0C0C; text-decoration: none; font-size: 14px; font-weight: 600; padding: 12px 20px; border-radius: 999px; background: #F6F6F8">Smart mirror + AR try-on</a>
+<a href="#service" style="display: inline-flex; align-items: center; border: 1px solid transparent; color: #0C0C0C; text-decoration: none; font-size: 14px; font-weight: 600; padding: 12px 20px; border-radius: 999px; background: #F6F6F8">Service blueprint</a>
+</div>
+</div>
+</section>
+
+<div style="max-width: 1440px; margin: 0 auto; padding: 40px 32px 56px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; box-sizing: border-box">
+
+<aside style="flex: 1 1 240px; max-width: 280px; position: sticky; top: 88px; background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 24px; display: flex; flex-direction: column; gap: 24px; box-sizing: border-box; box-shadow: 0 12px 30px rgba(89,9,2,0.06); max-height: calc(100vh - 108px); overflow-y: auto">
+<a href="index.html#archive" style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; text-decoration: none; min-height: 44px; color: #0C0C0C"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"></path></svg>Archive</a>
+<nav aria-label="Contents" style="display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #8C4637; padding-bottom: 6px">CONTENTS</div>
+<a href="#problem" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #0C0C0C; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #CE3124; min-width: 20px">01</span><span>Asking the price</span></a><a href="#journey" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #0C0C0C; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #CE3124; min-width: 20px">02</span><span>User journey</span></a><a href="#design" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #0C0C0C; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #CE3124; min-width: 20px">03</span><span>Design approach</span></a><a href="#cards" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #0C0C0C; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #CE3124; min-width: 20px">04</span><span>RFID product cards</span></a><a href="#mirror" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #0C0C0C; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #CE3124; min-width: 20px">05</span><span>Interactive smart mirror</span></a><a href="#service" style="display: flex; gap: 10px; align-items: baseline; font-size: 14px; line-height: 1.4; text-decoration: none; color: #0C0C0C; padding: 4px 0"><span style="font-size: 12px; font-weight: 600; color: #CE3124; min-width: 20px">06</span><span>Service blueprint</span></a>
+</nav>
+<div style="display: flex; flex-direction: column; gap: 14px; border-top: 1px solid #E0E0E4; padding-top: 20px">
+<div style="font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #8C4637">PROJECT INFO</div>
+<div><div style="font-size: 12px; color: #6E6E73">Type</div><div style="font-size: 14px; font-weight: 600; line-height: 1.45; padding-top: 2px; color: #0C0C0C">Service design</div></div><div><div style="font-size: 12px; color: #6E6E73">Date</div><div style="font-size: 14px; font-weight: 600; line-height: 1.45; padding-top: 2px; color: #0C0C0C">Mar – Jul 2024</div></div><div><div style="font-size: 12px; color: #6E6E73">Role</div><div style="font-size: 14px; font-weight: 600; line-height: 1.45; padding-top: 2px; color: #0C0C0C">Service designer</div></div><div><div style="font-size: 12px; color: #6E6E73">Deliverables</div><div style="font-size: 14px; font-weight: 600; line-height: 1.45; padding-top: 2px; color: #0C0C0C">RFID pendant cards · Smart mirror with AR try-on · Service blueprint</div></div>
+</div>
+</aside>
+
+<main id="main" style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+
+
+<section aria-label="At a glance" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 24px 28px; display: flex; flex-direction: column; gap: 14px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #590902">AT A GLANCE</div><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px"><div style="background: #FFFFFF; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #CE3124">THE PROBLEM</div><div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">Luxury stores hide prices. Asking feels awkward, so 63% of U.S. luxury shoppers buy online instead.</div></div><div style="background: #FFFFFF; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #CE3124">THE GOAL</div><div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">Design a self-service system that lets shoppers explore privately, cuts stress for both sides and speeds up decisions.</div></div><div style="background: #FFFFFF; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #CE3124">MY ROLE</div><div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">Service designer. User research, journey map, service blueprint, RFID cards and smart mirror.</div></div><div style="background: #FFFFFF; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #CE3124">TIMELINE</div><div style="font-size: 14px; line-height: 1.55; color: #0C0C0C">Mar – Jul 2024 · concept for THE ROW (unaffiliated).</div></div></div></section>
+
+
+
+<section id="problem" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #CE3124">I</div>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.08; font-weight: 600; color: #590902">Why is asking the price so awkward?</h2>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<img src="assets/img/3de4c41e3a2b150a2775ffd034a0eeb3.webp" alt="Storyboard: a customer asks the price of a bag, hears it costs $5,300, says she will think about it and leaves embarrassed; 63% of U.S. luxury customers shop online to avoid this" style="width: 100%; height: auto; border-radius: 14px; display: block">
+<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #E0E0E4; padding-top: 24px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Who hides prices, and why?</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #0C0C0C">Mostly <b style="color: #8C4637">luxury brands</b> known for <b style="color: #8C4637">quality</b> and <b style="color: #8C4637">design</b>: Louis Vuitton, Hermès, Cartier, Tiffany &amp; Co.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-size: 13px; font-weight: 600; background: #FFFFFF; color: #590902; border-radius: 999px; padding: 7px 12px">1 · Signal luxury</span>
+<span style="font-size: 13px; font-weight: 600; background: #FFFFFF; color: #590902; border-radius: 999px; padding: 7px 12px">2 · Focus on quality and design</span>
+<span style="font-size: 13px; font-weight: 600; background: #FFFFFF; color: #590902; border-radius: 999px; padding: 7px 12px">3 · Personalized shopping experience</span>
+<span style="font-size: 13px; font-weight: 600; background: #FFFFFF; color: #590902; border-radius: 999px; padding: 7px 12px">4 · Flexible pricing</span>
+<span style="font-size: 13px; font-weight: 600; background: #CE3124; color: #FFFFFF; border-radius: 999px; padding: 7px 12px">5 · More sales chances</span>
+</div>
+</div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Where it started: me</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #0C0C0C">I went handbag shopping and nothing was <b style="color: #CE3124">priced</b>. So I asked. It was <b style="color: #CE3124">embarrassing</b>: way over my budget.</p>
+<div style="background: #FFFFFF; border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px">
+<div><b style="color: #8C4637">Customer:</b> “This one looks nice. How much is it?”</div>
+<div><b style="color: #8C4637">Shopper’s guide:</b> “This one is from our latest collection. It costs $5,300.”</div>
+<div><b style="color: #8C4637">Customer:</b> “Oh, okay. I will think about it…”</div>
+<div style="font-style: italic; color: #6E6E73">Inner thought: “That’s way more expensive than I thought…”</div>
+</div>
+<div style="display: flex; gap: 16px; align-items: center; background: #590902; color: #FFFFFF; border-radius: 14px; padding: 16px 20px">
+<div style="font-size: 44px; font-weight: 600; color: #FFD7D4; line-height: 1">63%</div>
+<div style="font-size: 14px; line-height: 1.5">of U.S. luxury shoppers buy online to skip moments like this. Stores lose <b style="color: #FFD7D4">potential customers</b>.</div>
+</div>
+</div>
+<img loading="lazy" decoding="async" src="assets/img/daaec2a3bc48a7b892f2ca78551ae860.webp" alt="Collage: luxury brands don’t mark the price — Louis Vuitton, Hermès, Cartier and Tiffany &amp; Co. — for five reasons: highlighting luxury, emphasizing quality and design, a personalized shopping experience, flexible price fluctuations and increasing sales opportunities" style="width: 100%; height: auto; border-radius: 14px; display: block">
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #E0E0E4; padding-top: 24px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Why brands should care</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #8C4637">SALES ARE FALLING</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px">
+<div><div style="font-size: 28px; font-weight: 600; color: #CE3124">−16%</div><div style="font-size: 12px; color: #6E6E73">Burberry shares in one day (2024)</div></div>
+<div><div style="font-size: 28px; font-weight: 600; color: #CE3124">−7.5%</div><div style="font-size: 12px; color: #6E6E73">Hugo Boss shares, the next day</div></div>
+<div><div style="font-size: 28px; font-weight: 600; color: #CE3124">~−30%</div><div style="font-size: 12px; color: #6E6E73">S&amp;P 500 Textiles, Apparel &amp; Luxury Goods index, year to date</div></div>
+</div>
+</div>
+<div style="background: #FFFFFF; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.08em; color: #8C4637">FAST FASHION IS CATCHING UP</div>
+<div style="font-size: 22px; font-weight: 600; letter-spacing: 0.04em">ZARA · SHEIN · H&amp;M</div>
+<div style="font-size: 14px; line-height: 1.55; font-style: italic; color: #0C0C0C">“Now, brands will need to readjust their merchandising strategies to reflect the current economic realities.” <span style="font-style: normal; color: #6E6E73">— Joanne Chow</span></div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section id="journey" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #CE3124">3 · USER JOURNEY</div>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.08; font-weight: 600; color: #590902">One store visit, two stressed people</h2>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.6; color: #0C0C0C; max-width: 760px">I mapped <b style="color: #8C4637">each step</b> of a store visit to see <b style="color: #8C4637">what frustrates shoppers and staff</b>.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px">
+<div style="background: #FFFFFF; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #8C4637">CUSTOMER · EMMA</div><div style="font-size: 14px; line-height: 1.5">Busy businesswoman. <b>Scenario:</b> Emma needs clothes for a conference and has a short break to shop.</div></div>
+<div style="background: #FFFFFF; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #8C4637">EXPECTATIONS</div><div style="font-size: 14px; line-height: 1.6">Quick<br>Comfortable<br>Finds the right bag</div></div>
+<div style="background: #FFFFFF; border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 6px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #8C4637">SHOPPER’S GUIDE · SARAH</div><div style="font-size: 14px; line-height: 1.5">Sales associate, 5+ years in luxury retail.</div></div>
+</div>
+<div style="width: 100%; overflow-x: auto; overflow-y: hidden; border-radius: 20px; border: 1px solid transparent; box-sizing: border-box; -webkit-overflow-scrolling: touch; background: #FFFFFF"><div style="width: 1600px; height: 984px; flex: none">
+
+<div style="width: 100%; min-height: 984px; box-sizing: border-box; background: #FBF7F6; border-radius: 20px; padding: 28px; font-family: Inter, system-ui, sans-serif; color: #2B2523; display: flex; flex-direction: column; gap: 20px">
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; gap: 14px; align-items: center">
+<div style="display: flex; flex: none">
+<div style="width: 48px; height: 48px; border-radius: 50%; background: #CE3124; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 17px; border: 3px solid #FBF7F6">E</div>
+<div style="width: 48px; height: 48px; border-radius: 50%; background: #590902; color: #FFD7D4; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 17px; border: 3px solid #FBF7F6; margin-left: -14px">S</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="font-size: 11px; font-weight: 700; letter-spacing: 0.12em; color: #73635F">USER JOURNEY MAP · CUSTOMER EMMA × SHOPPER’S GUIDE SARAH · ONE STORE VISIT</div>
+<div style="font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: #590902">One luxury store visit, two stressful jobs.</div>
+</div>
+</div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<div style="max-width: 300px; font-size: 12px; line-height: 1.5; color: #430C00; background: #FFFFFF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 10px 14px"><b>Emma’s goal:</b> find the right bag in a short break, without asking for prices.</div>
+<div style="max-width: 300px; font-size: 12px; line-height: 1.5; color: #2B2523; background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 10px 14px"><b>Sarah’s goal:</b> read Emma’s needs fast and keep a positive impression.</div>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: 132px repeat(5, minmax(0, 1fr)); gap: 6px">
+
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; display: flex; align-items: center">PHASE</div>
+
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 11px; font-weight: 800; color: #590902; background: #FFD7D4; border-radius: 999px; padding: 2px 8px">1</span><span style="font-size: 14px; font-weight: 800">Needs identification</span></div>
+<div style="aspect-ratio: 5 / 3; border-radius: 8px; overflow: hidden; background: #F4EEEC"><img src="assets/img/0a51df3f0c2857a8173b110d71ef9668.webp" alt="Needs identification" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</div>
+
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 11px; font-weight: 800; color: #590902; background: #FFD7D4; border-radius: 999px; padding: 2px 8px">2</span><span style="font-size: 14px; font-weight: 800">Product exploration</span></div>
+<div style="aspect-ratio: 5 / 3; border-radius: 8px; overflow: hidden; background: #F4EEEC"><img src="assets/img/c840483b3470ae87d910cba252bed519.webp" alt="Product exploration" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</div>
+
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 11px; font-weight: 800; color: #590902; background: #FFD7D4; border-radius: 999px; padding: 2px 8px">3</span><span style="font-size: 14px; font-weight: 800">Try on product</span></div>
+<div style="aspect-ratio: 5 / 3; border-radius: 8px; overflow: hidden; background: #F4EEEC"><img src="assets/img/4bfd0184e77b2c840d2df92ea5bdecae.webp" alt="Try on product" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</div>
+
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 11px; font-weight: 800; color: #590902; background: #FFD7D4; border-radius: 999px; padding: 2px 8px">4</span><span style="font-size: 14px; font-weight: 800">Product inquiry</span></div>
+<div style="aspect-ratio: 5 / 3; border-radius: 8px; overflow: hidden; background: #F4EEEC"><img src="assets/img/33701086560f493bd0bfd85c39d67121.webp" alt="Product inquiry" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</div>
+
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px"><span style="font-size: 11px; font-weight: 800; color: #590902; background: #FFD7D4; border-radius: 999px; padding: 2px 8px">5</span><span style="font-size: 14px; font-weight: 800">Purchase decision</span></div>
+<div style="aspect-ratio: 5 / 3; border-radius: 8px; overflow: hidden; background: #F4EEEC"><img src="assets/img/7b617430d96419b54fc1639b737c42f5.webp" alt="Purchase decision" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</div>
+
+
+<div style="background: #FFD7D4; border-radius: 12px; padding: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; color: #430C00; display: flex; flex-direction: column; gap: 4px">EMMA DOES<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.02em; color: #8C4637">customer</span></div>
+
+<div style="background: #FFFFFF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">•</span><span>Enters the store and is greeted by Sarah</span></div><div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">•</span><span>Explains what she needs</span></div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">•</span><span>Looks through the bags Sarah brings out</span></div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">•</span><span>Tries on the bags she likes</span></div><div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">•</span><span>Judges fit, comfort and overall look</span></div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">•</span><span>Asks about prices and other details</span></div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">•</span><span>Makes her purchase decision after consideration</span></div>
+</div>
+
+
+<div style="background: #EFE4E1; border-radius: 12px; padding: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; color: #590902; display: flex; flex-direction: column; gap: 4px">SARAH DOES<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.02em; color: #73635F">shopper’s guide</span></div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">•</span><span>Greets Emma</span></div><div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">•</span><span>Asks about her needs and preferences</span></div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">•</span><span>Shows products that match</span></div><div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">•</span><span>Shares design and quality details</span></div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">•</span><span>Fetches each bag Emma wants to try</span></div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">•</span><span>Tells Emma the price</span></div><div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">•</span><span>Answers her questions</span></div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">•</span><span>Assists with checkout</span></div>
+</div>
+
+
+<div style="background: #F7EEEC; border-radius: 12px; padding: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; color: #590902; display: flex; flex-direction: column; justify-content: space-between">EMOTION<span style="font-size: 10px; font-weight: 600; letter-spacing: 0.04em; color: #73635F">at ease ↑<br>stressed ↓</span></div>
+<div style="grid-column: 2 / -1; position: relative; height: 176px; background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; overflow: hidden">
+<div style="position: absolute; left: 0; right: 0; top: 50%; border-top: 1px dashed #E2D3CF"></div>
+
+<div style="position: absolute; top: 0; bottom: 0; left: 40%; width: 20%; background: rgba(206,49,36,0.05); border-left: 1px dashed #F1C9C5; box-sizing: border-box; padding: 8px 10px; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; color: #CE3124;">↻ REPETITIVE</div>
+
+<div style="position: absolute; top: 0; bottom: 0; left: 60%; width: 20%; background: rgba(206,49,36,0.05); border-left: 1px dashed #F1C9C5; box-sizing: border-box; padding: 8px 10px; font-size: 10px; font-weight: 800; letter-spacing: 0.08em; color: #CE3124;">↻ REPETITIVE</div>
+
+<svg aria-hidden="true" viewBox="0 0 500 100" preserveAspectRatio="none" style="position: absolute; left: 0; top: 34px; width: 100%; height: calc(100% - 68px)">
+<path d="M 50 27.5 C 100 27.5, 100 60, 150 60 C 200 60, 200 77.5, 250 77.5 C 300 77.5, 300 85, 350 85 C 400 85, 400 35, 450 35 L 450 100 L 50 100 Z" fill="#CE3124" fill-opacity="0.07"></path>
+<path d="M 50 42.50000000000001 C 100 42.50000000000001, 100 52.5, 150 52.5 C 200 52.5, 200 87.5, 250 87.5 C 300 87.5, 300 70, 350 70 C 400 70, 400 25, 450 25" fill="none" stroke="#8C6D68" stroke-width="2.5" stroke-dasharray="7 5" vector-effect="non-scaling-stroke" stroke-linejoin="round"></path>
+<path d="M 50 27.5 C 100 27.5, 100 60, 150 60 C 200 60, 200 77.5, 250 77.5 C 300 77.5, 300 85, 350 85 C 400 85, 400 35, 450 35" fill="none" stroke="#CE3124" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"></path>
+</svg>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #CE3124; border: 3px solid #FFFFFF; box-shadow: 0 0 0 1px #CE3124; transform: translate(-50%, -50%); box-sizing: border-box; left: 10%; top: calc(34px + (100% - 68px) * 0.275);"></div>
+<div style="position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-size: 11px; font-weight: 700; color: #CE3124; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #CE3124; left: 10%; top: calc(calc(34px + (100% - 68px) * 0.275) - 11px);">Focused</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #CE3124; border: 3px solid #FFFFFF; box-shadow: 0 0 0 1px #CE3124; transform: translate(-50%, -50%); box-sizing: border-box; left: 30%; top: calc(34px + (100% - 68px) * 0.6);"></div>
+<div style="position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-size: 11px; font-weight: 700; color: #CE3124; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #CE3124; left: 30%; top: calc(calc(34px + (100% - 68px) * 0.6) - 11px);">Overwhelmed</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #CE3124; border: 3px solid #FFFFFF; box-shadow: 0 0 0 1px #CE3124; transform: translate(-50%, -50%); box-sizing: border-box; left: 50%; top: calc(34px + (100% - 68px) * 0.775);"></div>
+<div style="position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-size: 11px; font-weight: 700; color: #CE3124; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #CE3124; left: 50%; top: calc(calc(34px + (100% - 68px) * 0.775) - 11px);">Unsure</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #CE3124; border: 3px solid #FFFFFF; box-shadow: 0 0 0 1px #CE3124; transform: translate(-50%, -50%); box-sizing: border-box; left: 70%; top: calc(34px + (100% - 68px) * 0.85);"></div>
+<div style="position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-size: 11px; font-weight: 700; color: #CE3124; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #CE3124; left: 70%; top: calc(calc(34px + (100% - 68px) * 0.85) - 11px);">Anxious</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #CE3124; border: 3px solid #FFFFFF; box-shadow: 0 0 0 1px #CE3124; transform: translate(-50%, -50%); box-sizing: border-box; left: 90%; top: calc(34px + (100% - 68px) * 0.35);"></div>
+<div style="position: absolute; transform: translate(-50%, -100%); white-space: nowrap; font-size: 11px; font-weight: 700; color: #CE3124; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #CE3124; left: 90%; top: calc(calc(34px + (100% - 68px) * 0.35) - 11px);">Hopeful</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 3px solid #73635F; box-shadow: 0 0 0 1px #73635F; transform: translate(-50%, -50%); box-sizing: border-box; left: 10%; top: calc(34px + (100% - 68px) * 0.42500000000000004);"></div>
+<div style="position: absolute; transform: translate(-50%, 0); white-space: nowrap; font-size: 11px; font-weight: 700; color: #73635F; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #73635F; left: 10%; top: calc(calc(34px + (100% - 68px) * 0.42500000000000004) + 11px);">Alert</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 3px solid #73635F; box-shadow: 0 0 0 1px #73635F; transform: translate(-50%, -50%); box-sizing: border-box; left: 30%; top: calc(34px + (100% - 68px) * 0.525);"></div>
+<div style="position: absolute; transform: translate(-50%, 0); white-space: nowrap; font-size: 11px; font-weight: 700; color: #73635F; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #73635F; left: 30%; top: calc(calc(34px + (100% - 68px) * 0.525) + 11px);">Stretched</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 3px solid #73635F; box-shadow: 0 0 0 1px #73635F; transform: translate(-50%, -50%); box-sizing: border-box; left: 50%; top: calc(34px + (100% - 68px) * 0.875);"></div>
+<div style="position: absolute; transform: translate(-50%, 0); white-space: nowrap; font-size: 11px; font-weight: 700; color: #73635F; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #73635F; left: 50%; top: calc(calc(34px + (100% - 68px) * 0.875) + 11px);">Run ragged</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 3px solid #73635F; box-shadow: 0 0 0 1px #73635F; transform: translate(-50%, -50%); box-sizing: border-box; left: 70%; top: calc(34px + (100% - 68px) * 0.7);"></div>
+<div style="position: absolute; transform: translate(-50%, 0); white-space: nowrap; font-size: 11px; font-weight: 700; color: #73635F; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #73635F; left: 70%; top: calc(calc(34px + (100% - 68px) * 0.7) + 11px);">Careful</div>
+
+<div style="position: absolute; width: 14px; height: 14px; border-radius: 50%; background: #FFFFFF; border: 3px solid #73635F; box-shadow: 0 0 0 1px #73635F; transform: translate(-50%, -50%); box-sizing: border-box; left: 90%; top: calc(34px + (100% - 68px) * 0.25);"></div>
+<div style="position: absolute; transform: translate(-50%, 0); white-space: nowrap; font-size: 11px; font-weight: 700; color: #73635F; background: #FFFFFF; padding: 1px 7px; border-radius: 999px; border: 1px solid #73635F; left: 90%; top: calc(calc(34px + (100% - 68px) * 0.25) + 11px);">Relieved</div>
+
+</div>
+
+<div style="background: #F7EEEC; border-radius: 12px; padding: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; color: #590902">EMMA THINKS</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; font-size: 12px; line-height: 1.45; font-style: italic; color: #590902">“I want to make the most of my limited time here.”</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; font-size: 12px; line-height: 1.45; font-style: italic; color: #590902">“There are too many options. How can I quickly find the perfect one?”</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; font-size: 12px; line-height: 1.45; font-style: italic; color: #590902">“I need to be sure this is what I want.”</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; font-size: 12px; line-height: 1.45; font-style: italic; color: #590902">“I really hope this one is within my budget.”</div>
+
+<div style="background: #FFFFFF; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; font-size: 12px; line-height: 1.45; font-style: italic; color: #590902">“I want this checkout process to be quick and smooth.”</div>
+
+
+<div style="background: #FFD7D4; border-radius: 12px; padding: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; color: #430C00">PAIN POINTS<br><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.02em; color: #8C4637">Emma</span></div>
+
+<div style="background: #FFF1EF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #430C00; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">!</span><span>Pressure and stress in the first interaction to clarify needs</span></div>
+</div>
+
+<div style="background: #FFF1EF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #430C00; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">!</span><span>Overwhelmed by too many choices and too much product info</span></div>
+</div>
+
+<div style="background: #FFF1EF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #430C00; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">!</span><span>Limited sizes or styles</span></div><div style="font-size: 12px; line-height: 1.45; color: #430C00; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">!</span><span>Pressure to decide quickly</span></div>
+</div>
+
+<div style="background: #FFF1EF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #430C00; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">!</span><span>Uncomfortable asking for prices directly, again and again</span></div>
+</div>
+
+<div style="background: #FFF1EF; border: 1px solid #F1C9C5; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #430C00; display: flex; gap: 6px"><span style="color: #CE3124; font-weight: 800">!</span><span>Unsure about the decision because time is short</span></div>
+</div>
+
+
+<div style="background: #EFE4E1; border-radius: 12px; padding: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; color: #590902">PAIN POINTS<br><span style="font-size: 10px; font-weight: 600; letter-spacing: 0.02em; color: #73635F">Sarah</span></div>
+
+<div style="background: #F7F2F1; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">!</span><span>Must assess the needs quickly</span></div><div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">!</span><span>Must keep a positive impression</span></div>
+</div>
+
+<div style="background: #F7F2F1; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">!</span><span>Needs extensive product knowledge</span></div><div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">!</span><span>Has to personalize every recommendation</span></div>
+</div>
+
+<div style="background: #F7F2F1; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">!</span><span>Repeatedly fetching different products for try-on</span></div>
+</div>
+
+<div style="background: #F7F2F1; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">!</span><span>Handling price questions discreetly to avoid embarrassing her</span></div>
+</div>
+
+<div style="background: #F7F2F1; border: 1px solid #E2D3CF; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; display: flex; gap: 6px"><span style="color: #590902; font-weight: 800">!</span><span>Keeping checkout smooth and efficient</span></div>
+</div>
+
+
+<div style="background: #CE3124; color: #FFFFFF; border-radius: 12px; padding: 12px; font-size: 11px; font-weight: 800; letter-spacing: 0.1em">WHERE THE DESIGN HELPS</div>
+
+<div style="background: #FFFFFF; border: 1.5px solid #CE3124; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: #CE3124">SELF-SERVICE SYSTEM</div>
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; font-weight: 500">Emma can start browsing on her own; Sarah greets her without an interview.</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1.5px solid #CE3124; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: #CE3124">FILTERS + RFID CARDS</div>
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; font-weight: 500">Filter by color, style, material and series; scan a card to see full product info.</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1.5px solid #CE3124; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: #CE3124">AR TRY-ON · SMART MIRROR</div>
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; font-weight: 500">Emma compares bags in the mirror; Sarah stops running to the stockroom.</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1.5px solid #CE3124; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: #CE3124">PRICE ON THE CARD</div>
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; font-weight: 500">The price appears privately when Emma scans the card, so nobody has to ask.</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1.5px solid #CE3124; border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 10px; font-weight: 800; letter-spacing: 0.1em; color: #CE3124">STAFF FREED UP</div>
+<div style="font-size: 12px; line-height: 1.45; color: #2B2523; font-weight: 500">Sarah’s time goes to checkout, packaging and real advice instead of fetching.</div>
+</div>
+
+
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; font-size: 11px; color: #73635F">
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="26" height="6"><line x1="0" y1="3" x2="26" y2="3" stroke="#CE3124" stroke-width="3"></line></svg>Emma (customer)</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="26" height="6"><line x1="0" y1="3" x2="26" y2="3" stroke="#8C6D68" stroke-width="2.5" stroke-dasharray="7 5"></line></svg>Sarah (shopper’s guide)</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="font-size: 10px; font-weight: 800; letter-spacing: 0.08em; color: #CE3124; background: #FFF1EF; border-radius: 999px; padding: 2px 8px">↻ REPETITIVE</span>Phases that repeat until Emma finds the bag</span>
+<span>Phases 3 and 4 are the low point for both: Emma keeps trying and asking, and Sarah keeps fetching and answering.</span>
+</div>
+</div>
+</div></div>
+<div style="font-size: 12px; color: #6E6E73">Scroll sideways for all five phases →</div>
+</section>
+
+
+<section id="design" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #CE3124">II</div>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.08; font-weight: 600; color: #590902">Make it private, make it faster</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="font-size: 15px; font-weight: 600">Pain points · shopper</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.55">Stress from interactions to clarify needs · decision difficulty from too many options</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.55">Endless try-ons · embarrassed to ask the price</div></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="font-size: 15px; font-weight: 600">Pain points · shopper’s guide</div>
+<div style="background: #E0E0E4; border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.55">Must read needs fast and recommend well</div>
+<div style="background: #E0E0E4; border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.55">Constant fetching · nonstop questions</div></div>
+<div style="display: flex; flex-direction: column; gap: 10px; background: #590902; color: #FFFFFF; border-radius: 14px; padding: 16px 18px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #FFD7D4">DESIGN AIM</div><div style="font-size: 15px; line-height: 1.55">Select a brand as a case study to develop and implement a system that enhances the shopping experience, reduces stress, and streamlines decision-making.</div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 15px; font-weight: 600">How might we…</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px">
+<div style="border: 1px solid #CA857F; border-radius: 14px; overflow: hidden"><div style="background: linear-gradient(90deg, #8C4637, #CA857F); color: #FFFFFF; font-weight: 600; font-size: 17px; padding: 12px 16px">Digital solutions to avoid interaction</div><div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5"><div>• Self-service kiosks with complete product information</div><div>• Scannable cards for the kiosks</div><div>• Price and details linked to the card</div></div></div>
+<div style="border: 1px solid #CA857F; border-radius: 14px; overflow: hidden"><div style="background: linear-gradient(90deg, #8C4637, #CA857F); color: #FFFFFF; font-weight: 600; font-size: 17px; padding: 12px 16px">Streamline the decision-making process</div><div style="padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5"><div>• Filter by color, style and more</div><div>• Suggest close matches</div><div>• Virtual try-on with AR (augmented reality)</div></div></div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 15px; font-weight: 600">Design points</div>
+<img loading="lazy" decoding="async" src="assets/img/e64ecdb62fecb4ac3d591b03685d59e5.webp" alt="Design points: self-service retail assist system, RFID-enabled product information cards, interactive self-service smart mirror, filtering and recommendation system, AR try-on technology" style="width: 100%; height: auto; border-radius: 14px; display: block; border: 1px solid transparent; background: #FFFFFF">
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; border-top: 1px solid #E0E0E4; padding-top: 18px">
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="font-size: 15px; font-weight: 600">Why THE ROW</div>
+<div style="font-size: 15px; line-height: 1.6"><b style="color: #CE3124">THE ROW</b>: a modern American <b>luxury fashion brand</b> founded by Mary-Kate and Ashley Olsen in 2006, with a reputation for exceptional craftsmanship.</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 1.5">
+<div><b style="color: #590902">Fits the research:</b> high-end service, no price tags.</div>
+<div><b style="color: #590902">Ready for the solution:</b> digital transformation readiness, and a customer base likely to appreciate tech-driven solutions.</div>
+</div>
+<div style="font-size: 12px; color: #6E6E73">A student concept, not affiliated with THE ROW.</div>
+<div style="font-size: 14px; line-height: 1.55">First, I sorted every bag they sell:</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px">
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 12px 10px; text-align: center"><div style="font-size: 24px; font-weight: 600; color: #FFD7D4">×35</div><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em">COLORS</div></div>
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 12px 10px; text-align: center"><div style="font-size: 24px; font-weight: 600; color: #FFD7D4">×6</div><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em">STYLES</div></div>
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 12px 10px; text-align: center"><div style="font-size: 24px; font-weight: 600; color: #FFD7D4">×10</div><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em">MATERIALS</div></div>
+<div style="background: #590902; color: #FFFFFF; border-radius: 12px; padding: 12px 10px; text-align: center"><div style="font-size: 24px; font-weight: 600; color: #FFD7D4">×11</div><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.08em">SERIES</div></div>
+</div>
+</div>
+<img loading="lazy" decoding="async" src="assets/img/bdb0811db530502af5d59add7765a8c7.webp" alt="THE ROW handbags sorted into four categories: color (×35), style (×6), material (×10) and series (×11), with example bags for each" style="flex: 1 1 320px; width: 0; min-width: 0; max-width: 100%; height: auto; border-radius: 14px; display: block">
+</div>
+</section>
+
+
+<section id="cards" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #CE3124">DESIGN POINT 1</div>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.08; font-weight: 600; color: #590902">A card for every bag</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+<div style="flex: 0 1 415px; min-width: 280px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 18px; font-weight: 600">1.1 Card design</div>
+<p style="margin: 0; min-height: 4.8em; font-size: 14px; line-height: 1.6; color: #0C0C0C">Each card shows the bag’s <b>color, material, style and series</b>, the store’s own categories. The sketch turns one bag into a bag-charm pendant.</p>
+<img loading="lazy" decoding="async" src="assets/img/64e1d412d79327c603cc695c3ab61c5f.webp" alt="Card design sketch and photos of the finished bag-charm pendants" style="width: 100%; border-radius: 14px; display: block">
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 18px; font-weight: 600">1.2 How shoppers use it</div>
+<p style="margin: 0; min-height: 4.8em; font-size: 14px; line-height: 1.6; color: #0C0C0C">Customers bring the cards of the bags they like to the smart mirror; the reader matches each card with the handbag in the database.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px"><div style="position: relative"><img loading="lazy" decoding="async" src="assets/img/709b4de73db6f7bcd9a4c7b2e46614fa.webp" alt="Sketch: a shopper enters the store and browses handbags" style="width: 100%; aspect-ratio: 347 / 232; object-fit: cover; border-radius: 12px; display: block"><span style="position: absolute; top: 8px; left: 8px; width: 26px; height: 26px; border-radius: 50%; background: #CE3124; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">1</span></div><figcaption style="font-size: 13px; line-height: 1.45; color: #0C0C0C">Browse the store</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px"><div style="position: relative"><img loading="lazy" decoding="async" src="assets/img/c5b90605e7edf69b1320ab100fca1c37.webp" alt="Sketch: a hand picks the bag-charm card hanging from a handbag" style="width: 100%; aspect-ratio: 347 / 232; object-fit: cover; border-radius: 12px; display: block"><span style="position: absolute; top: 8px; left: 8px; width: 26px; height: 26px; border-radius: 50%; background: #CE3124; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">2</span></div><figcaption style="font-size: 13px; line-height: 1.45; color: #0C0C0C">Pick cards</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px"><div style="position: relative"><img loading="lazy" decoding="async" src="assets/img/7b15189425e2eebc872da5c0cf853208.webp" alt="Sketch: a card held up to the RFID reader" style="width: 100%; aspect-ratio: 347 / 232; object-fit: cover; border-radius: 12px; display: block"><span style="position: absolute; top: 8px; left: 8px; width: 26px; height: 26px; border-radius: 50%; background: #CE3124; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">3</span></div><figcaption style="font-size: 13px; line-height: 1.45; color: #0C0C0C">Tap them on the mirror’s reader</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 6px"><div style="position: relative"><img loading="lazy" decoding="async" src="assets/img/4fda02ff4cfa9e976bd149b48299ec5d.webp" alt="Sketch: a shopper reads product info on the smart mirror" style="width: 100%; aspect-ratio: 347 / 232; object-fit: cover; border-radius: 12px; display: block"><span style="position: absolute; top: 8px; left: 8px; width: 26px; height: 26px; border-radius: 50%; background: #CE3124; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; align-items: center; justify-content: center">4</span></div><figcaption style="font-size: 13px; line-height: 1.45; color: #0C0C0C">See the bag’s info</figcaption></figure>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #E0E0E4; padding-top: 22px">
+<div style="font-size: 18px; font-weight: 600">1.3 The tech: RFID</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px">
+<div style="background: #590902; color: #FFFFFF; border-radius: 14px; padding: 16px; font-size: 14px; line-height: 1.55"><b style="color: #FFD7D4">RFID (Radio Frequency Identification)</b> uses electromagnetic fields to automatically identify and <b style="color: #FFD7D4">track tags</b> attached to objects. Each tag holds a unique identifier read by <b style="color: #FFD7D4">RFID readers</b>, inside the bag charm and next to the smart mirror.</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 14px; font-weight: 600">Fast and efficient data retrieval</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 14px; font-weight: 600">Multiple-object scanning</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 14px; font-weight: 600">Enhanced security and accuracy</div>
+</div>
+</div>
+<div style="font-size: 15px; font-weight: 600; padding-top: 6px">Building the cards</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px">
+<div style="border: 1px solid #CA857F; border-radius: 12px; overflow: hidden"><div style="background: #8C4637; color: #FFFFFF; font-weight: 600; padding: 10px 14px">① Select RFID tags</div><div style="padding: 12px 14px; font-size: 13px; line-height: 1.5">Pick high-frequency (HF) tags that fit the card.</div></div>
+<div style="border: 1px solid #CA857F; border-radius: 12px; overflow: hidden"><div style="background: #8C4637; color: #FFFFFF; font-weight: 600; padding: 10px 14px">② Layer the card</div><div style="padding: 12px 14px; font-size: 13px; line-height: 1.5">Add multiple layers of material to encapsulate the tags.</div></div>
+<div style="border: 1px solid #CA857F; border-radius: 12px; overflow: hidden"><div style="background: #8C4637; color: #FFFFFF; font-weight: 600; padding: 10px 14px">③ Embed the RFID tag</div><div style="padding: 12px 14px; font-size: 13px; line-height: 1.5">Center it and glue it with acrylic adhesive.</div></div>
+</div>
+</div>
+</section>
+
+
+<section id="mirror" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #CE3124">DESIGN POINT 2</div>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.08; font-weight: 600; color: #590902">Interactive smart mirror</h2>
+<p style="margin: 4px 0 0; font-size: 15px; line-height: 1.6; color: #0C0C0C; max-width: 760px">One mirror does two jobs: <b style="color: #8C4637">filtering and recommendation system</b> with <b style="color: #8C4637">AR try-on</b>. The Vuforia SDK recognizes the scanned RFID tag and pulls up that bag’s information.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<div style="flex: 1 1 320px; min-width: 0; min-height: 480px; position: relative; border-radius: 14px; overflow: hidden"><img loading="lazy" decoding="async" src="assets/img/fa87723cc87a67347db1e8d7c5b1086a.webp" alt="A shopper tries on a green tote in AR at the smart mirror, with bag suggestions, color choices and product details on screen" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></div>
+<div style="flex: 1.6 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
+<img loading="lazy" decoding="async" src="assets/img/b80449644cb228df86973d13e0fd71cf.webp" alt="Smart mirror screen flow. Filtering and recommendation system: landing page, scan pendant for detailed handbag information, browsing bags, view browsing history. AR try-on technology: detailed view of handbag, AR camera authorization, AR try-on, compare and contrast" style="width: 100%; border-radius: 14px; display: block">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 1.5"><b style="color: #590902">Filtering &amp; recommendation:</b> landing page → scan pendant for detailed bag info → browse bags → view browsing history</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 1.5"><b style="color: #590902">AR try-on:</b> detailed view → camera authorization → AR try-on → compare and contrast</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section id="service" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 36px; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #CE3124">SERVICE BLUEPRINT</div>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.08; font-weight: 600; color: #590902">Self-service retail assist system</h2>
+</div>
+<div style="width: 100%; overflow-x: auto; overflow-y: hidden; border: 1px solid transparent; border-radius: 16px; background: #FFFFFF; box-sizing: border-box; -webkit-overflow-scrolling: touch">
+<div style="min-width: 1400px; box-sizing: border-box; padding: 20px 20px 22px 8px; display: grid; grid-template-columns: 150px 56fr 84fr 104fr 92fr 196fr 118fr 96fr 88fr 124fr 236fr 92fr 86fr; gap: 6px">
+<div style="grid-column: 1; grid-row: 1 / 2; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 2px; text-align: right; padding-right: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #590902"><span>TIME</span></div>
+<div style="grid-column: 2 / 4; grid-row: 1; font-size: 12px; font-weight: 600; color: #590902; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 4px 0">5–25 mins</div>
+<div style="grid-column: 4 / 11; grid-row: 1; font-size: 12px; font-weight: 600; color: #590902; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 4px 0"><span style="flex: 1; height: 8px; border: 1.5px dashed #8C6D68; border-right: none; border-bottom: none; border-top: none; border-left: 1.5px solid #8C6D68; background: linear-gradient(#8C6D68, #8C6D68) center / 100% 1.5px no-repeat"></span><span>20–70 mins</span><span style="flex: 1; height: 8px; border-right: 1.5px solid #8C6D68; background: linear-gradient(#8C6D68, #8C6D68) center / 100% 1.5px no-repeat"></span></div>
+<div style="grid-column: 11 / 12; grid-row: 1; font-size: 12px; font-weight: 600; color: #590902; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 4px 0">20–30 mins</div>
+<div style="grid-column: 12 / 14; grid-row: 1; font-size: 12px; font-weight: 600; color: #590902; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 4px 0">5–10 mins</div>
+<div style="grid-column: 1; grid-row: 2 / 3; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 2px; text-align: right; padding-right: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #590902"><span>EVIDENCE</span></div>
+<div style="grid-column: 2 / 4; grid-row: 2 / 3; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #6E5753; color: #FFFFFF; min-height: 56px">Retail location<br>+ product signage</div>
+<div style="grid-column: 4 / 6; grid-row: 2 / 3; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #6E5753; color: #FFFFFF; min-height: 56px">Bag-charm pendant<br>+ RFID reader</div>
+<div style="grid-column: 6 / 7; grid-row: 2 / 3; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #6E5753; color: #FFFFFF; min-height: 56px">Smart mirror</div>
+<div style="grid-column: 7 / 11; grid-row: 2 / 3; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #6E5753; color: #FFFFFF; min-height: 56px">Smart mirror’s AR visualization<br>+ high-resolution camera</div>
+<div style="grid-column: 11 / 12; grid-row: 2 / 3; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #6E5753; color: #FFFFFF; min-height: 56px">Retail location</div>
+<div style="grid-column: 12 / 14; grid-row: 2 / 3; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #6E5753; color: #FFFFFF; min-height: 56px">Credit card<br>+ receipts</div>
+<div style="grid-column: 1; grid-row: 3 / 4; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 2px; text-align: right; padding-right: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #590902"><span>CUSTOMER<br>JOURNEY</span></div>
+<div style="grid-column: 2 / 3; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">Enter store</div>
+<div style="grid-column: 3 / 4; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">Browse handbags</div>
+<div style="grid-column: 4 / 5; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">Select RFID-tagged bag-charm pendant</div>
+<div style="grid-column: 5 / 6; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">Scan pendant</div>
+<div style="grid-column: 6 / 7; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">View handbag information</div>
+<div style="grid-column: 7 / 8; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">Click “AR Try-On”</div>
+<div style="grid-column: 8 / 9; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">Authorize AR camera</div>
+<div style="grid-column: 9 / 10; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">View AR overlay</div>
+<div style="grid-column: 10 / 11; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px">Compare and contrast</div>
+<div style="grid-column: 11 / 12; grid-row: 3; display: flex; flex-direction: column; gap: 6px"><div style="box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; flex: 1; justify-content: space-between; text-align: left">Browse other handbags<span style="flex: none; font-size: 10px; font-weight: 600; color: #CE3124; background: #F6F6F8; border-radius: 999px; padding: 2px 7px">↻ back to step 3</span></div><div style="box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; flex: 1">Consult the shopper’s guide</div></div>
+<div style="grid-column: 12 / 14; grid-row: 3 / 4; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #FFD7D4; color: #430C00; font-weight: 600; min-height: 76px; clip-path: polygon(0 0, 86% 0, 100% 50%, 86% 100%, 0 100%); padding-right: 22px">Checkout</div>
+<div style="grid-column: 1 / -1; grid-row: 4; display: flex; align-items: center; gap: 10px; padding: 2px 0"><span style="flex: none; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; color: #CE3124; width: 150px; text-align: right; padding-right: 10px; box-sizing: border-box">LINE OF INTERACTION</span><span style="flex: 1; border-top: 1.5px dashed #CE3124; opacity: 0.6"></span></div>
+<div style="grid-column: 1; grid-row: 5 / 6; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 2px; text-align: right; padding-right: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #590902"><span>FRONTSTAGE</span><span style="font-size: 10px; font-weight: 600; font-style: italic; letter-spacing: 0.02em; color: #6E6E73">Employee actions</span></div>
+<div style="grid-column: 2 / 3; grid-row: 5 / 6; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">Greets</div>
+<div style="grid-column: 11 / 12; grid-row: 5 / 6; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">Assist with product try-on</div>
+<div style="grid-column: 12 / 13; grid-row: 5 / 6; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">Accounting</div>
+<div style="grid-column: 13 / 14; grid-row: 5 / 6; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">Packaging</div>
+<div style="grid-column: 1; grid-row: 6 / 7; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 2px; text-align: right; padding-right: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #590902"><span style="font-size: 10px; font-weight: 600; font-style: italic; letter-spacing: 0.02em; color: #6E6E73">Technology</span></div>
+<div style="grid-column: 4 / 5; grid-row: 6 / 7; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">RFID tags</div>
+<div style="grid-column: 5 / 6; grid-row: 6 / 7; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">RFID reader</div>
+<div style="grid-column: 6 / 7; grid-row: 6 / 7; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">Smart mirror display</div>
+<div style="grid-column: 7 / 11; grid-row: 6 / 7; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">Smart mirror’s AR option</div>
+<div style="grid-column: 12 / 13; grid-row: 6 / 7; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #E0E0E4; color: #0C0C0C; min-height: 52px">Process transaction</div>
+<div style="grid-column: 1 / -1; grid-row: 7; display: flex; align-items: center; gap: 10px; padding: 2px 0"><span style="flex: none; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; color: #CE3124; width: 150px; text-align: right; padding-right: 10px; box-sizing: border-box">LINE OF VISIBILITY</span><span style="flex: 1; border-top: 1.5px dashed #CE3124; opacity: 0.6"></span></div>
+<div style="grid-column: 1; grid-row: 8 / 13; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 2px; text-align: right; padding-right: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #590902"><span>BACKSTAGE<br>ACTIONS</span></div>
+<div style="grid-column: 2 / 4; grid-row: 8 / 10; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Inventory management</div>
+<div style="grid-column: 4 / 5; grid-row: 8 / 9; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Bag-charm pendant design</div>
+<div style="grid-column: 4 / 5; grid-row: 9 / 12; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Tagging pendants with RFID tags</div>
+<div style="grid-column: 5 / 6; grid-row: 8 / 10; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Install RFID reader</div>
+<div style="grid-column: 6 / 7; grid-row: 8 / 9; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Information visual design</div>
+<div style="grid-column: 6 / 7; grid-row: 9 / 10; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Link tags with database</div>
+<div style="grid-column: 7 / 8; grid-row: 8 / 10; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Design AR system</div>
+<div style="grid-column: 8 / 9; grid-row: 8 / 10; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Privacy and security policy design</div>
+<div style="grid-column: 9 / 10; grid-row: 8 / 10; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Handbag 3D modeling</div>
+<div style="grid-column: 6 / 10; grid-row: 10 / 11; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Design and create smart mirror user interface</div>
+<div style="grid-column: 6 / 10; grid-row: 11 / 12; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Maintain and update smart mirror systems</div>
+<div style="grid-column: 6 / 7; grid-row: 12 / 13; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Organize database</div>
+<div style="grid-column: 12 / 14; grid-row: 8 / 10; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent">Manage stock</div>
+<div style="grid-column: 1 / -1; grid-row: 13; display: flex; align-items: center; gap: 10px; padding: 2px 0"><span style="flex: none; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; color: #CE3124; width: 150px; text-align: right; padding-right: 10px; box-sizing: border-box">LINE OF INTERNAL INTERACTION</span><span style="flex: 1; border-top: 1.5px dashed #CE3124; opacity: 0.6"></span></div>
+<div style="grid-column: 1; grid-row: 14 / 16; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; gap: 2px; text-align: right; padding-right: 10px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #590902"><span>SUPPORT<br>PROCESSES</span></div>
+<div style="grid-column: 2 / 4; grid-row: 14 / 15; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent; min-height: 52px">Supply chain management</div>
+<div style="grid-column: 4 / 5; grid-row: 14 / 15; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent; min-height: 52px">Pendant manufacture</div>
+<div style="grid-column: 4 / 5; grid-row: 15 / 16; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent; min-height: 52px">RFID technology support</div>
+<div style="grid-column: 6 / 7; grid-row: 14 / 15; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent; min-height: 52px">Centralized database management system</div>
+<div style="grid-column: 6 / 10; grid-row: 15 / 16; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent; min-height: 52px">IT support</div>
+<div style="grid-column: 11 / 12; grid-row: 14 / 15; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent; min-height: 52px">Staff training</div>
+<div style="grid-column: 12 / 14; grid-row: 14 / 15; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent; min-height: 52px">POS system</div>
+<div style="grid-column: 11 / 14; grid-row: 15 / 16; box-sizing: border-box; border-radius: 8px; padding: 8px 8px; font-size: 12px; line-height: 1.35; display: flex; align-items: center; justify-content: center; text-align: center; background: #F6F6F8; color: #0C0C0C; border: 1px solid transparent; min-height: 52px">Customer relationship management (CRM) system</div>
+</div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 11px; color: #6E6E73"><span>Columns follow the customer’s steps; each lane shows what supports that step.</span><span>Scroll sideways to see the full blueprint →</span></div>
+<div style="display: flex; flex-direction: column; gap: 6px; padding-top: 6px">
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #CE3124">3.2 · USER INTERACTION SCENARIO</div>
+<img loading="lazy" decoding="async" src="assets/img/e096ae4bae3f9d0dc3e2eca172b1ca37.webp" alt="Scenario in THE ROW store: a customer browses, picks an RFID bag-charm pendant, scans it at the reader and tries bags on at the smart mirror" style="width: 100%; border-radius: 14px; display: block">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; padding-top: 6px">
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 1.5"><b style="color: #CE3124">1</b> Browses handbags and picks the RFID-tagged pendant that matches the bag she wants.</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 1.5"><b style="color: #CE3124">2</b> Scans the pendant at the RFID reader, explores products and tries them on in AR at the mirror.</div>
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px 14px; font-size: 13px; line-height: 1.5"><b style="color: #CE3124">3</b> Ask a shop assistant to see the real bag.</div>
+</div>
+</div>
+</section>
+
+<nav aria-label="Next project" style="background: #F6F6F8; border: 1px solid transparent; border-radius: 32px; padding: 28px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; color: #6E6E73">NEXT · ARCHIVE</div><div style="font-size: 22px; font-weight: 600">Documentary film production</div><div style="font-size: 14px; color: #6E6E73">Two award-winning shorts in Guatemala</div></div>
+<a href="documentaries.html" style="display: inline-flex; align-items: center; gap: 8px; background: #590902; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600; padding: 13px 20px; border-radius: 999px">View next case study <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
+</nav>
+</main>
+</div>
+</div>
+</div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
